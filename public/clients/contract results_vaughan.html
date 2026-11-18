@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kelson and Tori: Your Goals vs. Your Loan Estimate</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@400;500;600&family=Cormorant+Garamond:ital,wght@1,400&display=swap" rel="stylesheet">
+<style>
+  :root{--gold:#B8860B;--cream:#F5F0E8;--char:#2C2C2C;--taupe:#E8E2D9;--white:#FFFFFF;}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{background:var(--cream);font-family:'Inter',sans-serif;color:var(--char);font-size:16px;line-height:1.6;padding:32px 12px;}
+  .page{max-width:720px;margin:0 auto;background:var(--white);border-top:4px solid var(--gold);box-shadow:0 6px 28px rgba(44,44,44,.08);padding:52px;}
+  header{display:flex;justify-content:space-between;align-items:flex-start;gap:20px;padding-bottom:24px;border-bottom:1px solid var(--taupe);}
+  .brand{font-family:'Playfair Display',serif;font-weight:700;font-size:18px;}
+  .tagline{font-size:11px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-top:4px;}
+  .contact{text-align:right;font-size:12px;opacity:.72;line-height:1.55;}
+  h1{font-family:'Playfair Display',serif;font-weight:700;font-size:40px;line-height:1.15;margin:36px 0 8px;}
+  .sub{font-size:16px;font-weight:500;color:var(--gold);margin-bottom:24px;}
+  .greeting p{margin-bottom:14px;}
+  .note{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:18px;line-height:1.5;}
+  h2{font-family:'Playfair Display',serif;font-weight:600;font-size:30px;margin:44px 0 6px;}
+  .h2sub{font-size:14px;opacity:.72;margin-bottom:22px;}
+  .goal{margin-bottom:28px;}
+  .goal-title{font-family:'Playfair Display',serif;font-weight:500;font-size:22px;margin-bottom:10px;display:flex;align-items:center;gap:10px;}
+  .check{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;background:var(--gold);color:var(--white);font-family:'Inter',sans-serif;font-size:14px;font-weight:600;flex:none;}
+  .pair{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+  .card{background:var(--cream);border:1px solid var(--taupe);border-radius:8px;padding:18px 20px;}
+  .card-label{font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;opacity:.6;margin-bottom:8px;}
+  .line{display:flex;justify-content:space-between;gap:12px;padding:6px 0;font-size:15px;border-bottom:1px solid var(--taupe);}
+  .line:last-child{border-bottom:none;}
+  .line .v{font-weight:500;text-align:right;white-space:nowrap;}
+  .gold{color:var(--gold);font-weight:600;}
+  .big{font-family:'Playfair Display',serif;font-weight:700;font-size:28px;line-height:1.2;}
+  .card p{font-size:15px;}
+  .result{margin-top:10px;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:17px;line-height:1.45;}
+  .total{border-top:2px solid var(--gold);margin-top:6px;padding-top:10px;display:flex;justify-content:space-between;align-items:baseline;}
+  .total .amt{font-family:'Playfair Display',serif;font-weight:700;font-size:28px;}
+  .summary{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+  .cta{background:var(--char);color:var(--cream);border-radius:8px;padding:32px;margin-top:44px;text-align:center;}
+  .cta h3{font-family:'Playfair Display',serif;font-weight:600;font-size:26px;margin-bottom:10px;color:var(--cream);}
+  .cta p{font-size:15px;opacity:.9;margin-bottom:20px;}
+  .btn{display:inline-block;background:var(--gold);color:var(--white);text-decoration:none;font-weight:600;font-size:15px;padding:13px 28px;border-radius:6px;}
+  .disclaimer{margin-top:32px;font-size:12px;opacity:.6;line-height:1.6;}
+  .disclaimer p{margin-bottom:8px;}
+  @media (max-width:540px){
+    .page{padding:32px 22px;}
+    header{flex-direction:column;}
+    .contact{text-align:left;}
+    h1{font-size:30px;}
+    h2{font-size:25px;}
+    .pair,.summary{grid-template-columns:1fr;}
+    .total .amt,.big{font-size:24px;}
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header>
+    <div>
+      <div class="brand">The Loan Lady Club</div>
+      <div class="tagline">Education First Mortgage Guidance</div>
+    </div>
+    <div class="contact">
+      Joanna Perry, Mortgage Broker<br>
+      NMLS #243348<br>
+      (916) 708-8555<br>
+      joanna@loanlady.club<br>
+      6939 Sunrise Blvd, Suite 225<br>
+      Citrus Heights, CA 95610
+    </div>
+  </header>
+
+  <h1>Your Goals vs. Your Loan Estimate</h1>
+  <div class="sub">6941 Franela Way, Citrus Heights</div>
+
+  <section class="greeting">
+    <p>Kelson and Tori,</p>
+    <p>When we sat down for your Buyer's Edge session on Monday, November 9, you told me what mattered most to you. We built your plan around those goals before you ever started shopping.</p>
+    <p>Your Loan Estimate came out on Wednesday, November 18. I want to walk you through it the same way we did in the office: one goal at a time, what you asked for on the left, and where we actually landed on the right.</p>
+  </section>
+
+  <h2>Goal by goal</h2>
+  <div class="h2sub">Every figure on the right comes straight from your Loan Estimate dated 11/18/2026.</div>
+
+  <div class="goal">
+    <div class="goal-title"><span class="check">✓</span>Keep the payment at or under $3,500</div>
+    <div class="pair">
+      <div class="card">
+        <div class="card-label">What you told me</div>
+        <div class="big">$3,500</div>
+        <p>A monthly ceiling, all in. Principal, interest, mortgage insurance, taxes, and homeowner's insurance.</p>
+      </div>
+      <div class="card">
+        <div class="card-label">Where we landed</div>
+        <div class="line"><span>Principal and interest</span><span class="v">$2,701.43</span></div>
+        <div class="line"><span>FHA mortgage insurance</span><span class="v">$194</span></div>
+        <div class="line"><span>Taxes and insurance (escrow)</span><span class="v">$523</span></div>
+        <div class="total"><span>Estimated total</span><span class="amt">$3,418</span></div>
+      </div>
+    </div>
+    <div class="result">About $82 a month under your ceiling. That cushion is yours, not something we had to stretch to reach.</div>
+  </div>
+
+  <div class="goal">
+    <div class="goal-title"><span class="check">✓</span>Use a seller credit of about $14,000 to buy down the rate</div>
+    <div class="pair">
+      <div class="card">
+        <div class="card-label">What you told me</div>
+        <div class="big">About $14,000</div>
+        <p>Ask the seller for a credit, and put it to work lowering your rate instead of leaving it on the table.</p>
+      </div>
+      <div class="card">
+        <div class="card-label">Where we landed</div>
+        <div class="line"><span>Seller credit</span><span class="v gold">$14,000</span></div>
+        <div class="line"><span>Rate buydown (discount points)</span><span class="v">$8,665</span></div>
+        <div class="line"><span>Left over for closing costs</span><span class="v">$5,335</span></div>
+        <div class="line"><span>Interest rate</span><span class="v">6.375%</span></div>
+      </div>
+    </div>
+    <div class="result">Your full $14,000 was negotiated. It paid for the entire rate buydown, and the remaining $5,335 went toward your other closing costs.</div>
+  </div>
+
+  <div class="goal">
+    <div class="goal-title"><span class="check">✓</span>Stay inside the shopping range</div>
+    <div class="pair">
+      <div class="card">
+        <div class="card-label">What you told me</div>
+        <div class="line"><span>Without a credit</span><span class="v">About $410,000</span></div>
+        <div class="line"><span>With a credit</span><span class="v">Up to about $450,000</span></div>
+      </div>
+      <div class="card">
+        <div class="card-label">Where we landed</div>
+        <div class="big">$441,000</div>
+        <p>Purchase price, with the seller credit in place.</p>
+      </div>
+    </div>
+    <div class="result">About $9,000 below the top of your range. You bought inside the plan, with room to spare.</div>
+  </div>
+
+  <div class="goal">
+    <div class="goal-title"><span class="check">✓</span>FHA financing, 30 year fixed</div>
+    <div class="pair">
+      <div class="card">
+        <div class="card-label">What you told me</div>
+        <p>FHA was the right fit for your down payment and your budget. A fixed rate, so the payment you plan around is the payment you keep.</p>
+      </div>
+      <div class="card">
+        <div class="card-label">Where we landed</div>
+        <div class="line"><span>Loan type</span><span class="v">FHA</span></div>
+        <div class="line"><span>Term</span><span class="v">30 year fixed</span></div>
+        <div class="line"><span>Down payment</span><span class="v gold">3.5%</span></div>
+        <div class="line"><span>Rate locked through</span><span class="v">Fri, Dec 18</span></div>
+      </div>
+    </div>
+    <div class="result">Your rate is locked, and the lock runs past your estimated closing date of Tuesday, December 15.</div>
+  </div>
+
+  <div class="goal">
+    <div class="goal-title"><span class="check">✓</span>Protecting the payment: homeowner's insurance</div>
+    <div class="pair">
+      <div class="card">
+        <div class="card-label">Quotes we gathered (annual)</div>
+        <div class="line"><span>Quote A</span><span class="v">$2,081.30</span></div>
+        <div class="line"><span>Quote B</span><span class="v">$1,988.00</span></div>
+        <div class="line"><span>Quote C</span><span class="v">$1,326.89</span></div>
+        <div class="line"><span>AAA (selected)</span><span class="v gold">$1,022.00</span></div>
+      </div>
+      <div class="card">
+        <div class="card-label">What it means for you</div>
+        <div class="line"><span>Your insurance</span><span class="v">About $85 a month</span></div>
+        <div class="line"><span>Savings vs. highest quote</span><span class="v gold">$1,059 a year</span></div>
+        <p style="margin-top:8px;">Insurance is part of your monthly payment, so this was a goal too, even if it did not have its own line on our list.</p>
+      </div>
+    </div>
+    <div class="result">Example only: with the highest quote, your estimated payment would have been about $3,506, which is over your ceiling. Shopping insurance is part of what keeps you under $3,500.</div>
+  </div>
+
+  <h2>Your numbers at a glance</h2>
+  <div class="h2sub">Estimates from your Loan Estimate. Final figures come on your Closing Disclosure.</div>
+
+  <div class="summary">
+    <div class="card">
+      <div class="card-label">Cash to close</div>
+      <div class="line"><span>Earnest money already in escrow</span><span class="v">$4,500</span></div>
+      <div class="line"><span>Seller credit applied</span><span class="v gold">$14,000</span></div>
+      <div class="total"><span>Estimated cash to close</span><span class="amt">$15,461</span></div>
+    </div>
+    <div class="card">
+      <div class="card-label">Loan summary</div>
+      <div class="line"><span>Purchase price</span><span class="v">$441,000</span></div>
+      <div class="line"><span>Loan amount</span><span class="v">$433,012</span></div>
+      <div class="line"><span>Interest rate</span><span class="v">6.375%</span></div>
+      <div class="line"><span>APR</span><span class="v">7.364%</span></div>
+    </div>
+  </div>
+  <p class="note" style="margin-top:18px;">A note on mortgage insurance: your loan amount includes the FHA upfront mortgage insurance of $7,447, which is financed rather than paid out of pocket. With 3.5% down, the $194 monthly mortgage insurance stays with this loan for its full term. That is something we can talk through together down the road as your equity grows.</p>
+
+  <div class="cta">
+    <h3>Questions about your Loan Estimate?</h3>
+    <p>If you want to go through any line together, book a time and we will walk it through the same way we did at Buyer's Edge.</p>
+    <a class="btn" href="https://link.theradcrm.com/widget/booking/3NaG5jwiaAoLvl0W0qNN">Book a time with Joanna</a>
+  </div>
+
+  <div class="disclaimer">
+    <p>The interest rate of 6.375% and APR of 7.364% shown are estimates based on the Loan Estimate issued Wednesday, November 18, 2026. All figures in this summary are estimates. This summary is not a loan approval or a commitment to lend. Final loan terms are subject to underwriting review, appraisal, and verification of all information.</p>
+    <p>Rate lock period: the interest rate is locked through Friday, December 18, 2026. Estimated closing date: Tuesday, December 15, 2026. Estimated monthly escrow of $523 includes property taxes and homeowner's insurance, and these amounts can change over time.</p>
+    <p>Joanna Perry, NMLS #243348. The Loan Lady Club is a DBA of Xpert Home Lending, Inc., NMLS #2179191. California Licensed Mortgage Broker, DFPI License 60DBO-160250. nmlsconsumeraccess.org</p>
+  </div>
+
+</div>
+</body>
+</html>
