@@ -132,3 +132,7 @@ The best answer for this family might not have been mine. They deserved to hear 
 When the daughter heard the result, she started thanking me right away. She had been carrying this whole transition for her family: the loss, the move, the sale, and the search. She finally had the loan option she felt they deserved.
 
 That's what people over profits looks like in practice. When you do it that way, everybody wins.
+
+<div class="social-embed">
+  <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DgeoieAG-an/" data-instgrm-version="14" style="max-width:500px; width:100%;"><a href="https://www.instagram.com/p/DgeoieAG-an/">See the story in 8 slides on Instagram</a></blockquote>
+</div>
