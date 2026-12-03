@@ -1,6 +1,7 @@
 ---
 import { getCollection, render } from 'astro:content';
 import Layout from '../../layouts/Layout.astro';
+import BlogHero from '../../components/BlogHero.astro';
 
 export async function getStaticPaths() {
   const posts = await getCollection('blog', ({ data }) => !data.draft);
@@ -64,23 +65,22 @@ const faqSchema = d.faqs.length
 
 <Layout title={d.seoTitle} description={d.description} canonical={url} ogImage={image} ogType="article">
   <Fragment slot="head">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;800&family=Crimson+Text:ital@1&display=swap" rel="stylesheet" />
     <script type="application/ld+json" set:html={JSON.stringify(articleSchema)} />
     {faqSchema && <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />}
   </Fragment>
 
   <article class="bg-white">
-    <header class="bg-warm-cream border-b border-warm-taupe">
-      <div class="max-w-3xl mx-auto px-6 py-14 md:py-20">
-        <a href="/blog" class="text-sm text-warm-gold font-medium hover:underline">Blog</a>
-        <span class="text-sm text-charcoal/60"> / {d.category}</span>
-        <h1 class="font-heading text-4xl md:text-5xl text-charcoal mt-4 leading-tight">{d.title}</h1>
-        <p class="mt-5 text-sm text-charcoal/70">
-          By <a href="/joanna-perry" class="underline hover:text-warm-gold">Joanna Perry</a>, Senior Mortgage Broker, NMLS 243348
-          <span class="mx-2">|</span>
-          <time datetime={published}>{displayDate}</time>
-        </p>
-      </div>
-    </header>
+    <BlogHero title={d.title} hook={d.hook} image={image} imageAlt={d.imageAlt ?? 'Joanna Perry, California mortgage broker'} eyebrow={d.category} />
+    <div class="border-b border-warm-taupe bg-warm-cream">
+      <p class="max-w-3xl mx-auto px-6 py-4 text-sm text-charcoal/70">
+        <a href="/blog" class="text-warm-gold font-medium hover:underline">Blog</a>
+        <span class="mx-2">|</span>
+        By <a href="/joanna-perry" class="underline hover:text-warm-gold">Joanna Perry</a>, Senior Mortgage Broker, NMLS 243348
+        <span class="mx-2">|</span>
+        <time datetime={published}>{displayDate}</time>
+      </p>
+    </div>
 
     <div class="blog-body max-w-3xl mx-auto px-6 py-12">
       <Content />
@@ -88,7 +88,7 @@ const faqSchema = d.faqs.length
 
     {d.faqs.length > 0 && (
       <section class="max-w-3xl mx-auto px-6 pb-12">
-        <h2 class="font-heading text-3xl md:text-4xl text-charcoal mb-6 leading-tight">Frequently asked questions</h2>
+        <h2 class="social-h2 mb-6">Frequently asked questions</h2>
         <div class="divide-y divide-warm-taupe border-y border-warm-taupe">
           {d.faqs.map((f) => (
             <details class="group py-5">
@@ -105,7 +105,8 @@ const faqSchema = d.faqs.length
 
     <section class="bg-charcoal text-warm-cream">
       <div class="max-w-3xl mx-auto px-6 py-14 text-center">
-        <h2 class="font-heading text-3xl md:text-4xl text-warm-cream leading-tight">Talk it through before you decide</h2>
+        <h2 class="social-h2 !text-white uppercase">Talk it through before you decide</h2>
+        <p class="cta-italic mt-2">The first conversation is free.</p>
         <p class="mt-4 text-warm-cream/85 leading-relaxed">
           The first step is a 30-minute phone consultation. There's no credit pull and no obligation.
           We'll talk through your goals and which options make sense to compare.
@@ -142,10 +143,22 @@ const faqSchema = d.faqs.length
     line-height: 1.8;
     margin-bottom: 1.25rem;
   }
+  .social-h2,
   .blog-body :global(h2) {
-    font-size: 1.875rem;
-    line-height: 1.25;
+    font-family: 'Montserrat', 'Inter', sans-serif;
+    font-weight: 800;
+    font-size: 1.6rem;
+    line-height: 1.2;
+    letter-spacing: -0.01em;
     color: #2c2c2c;
+  }
+  .cta-italic {
+    font-family: 'Crimson Text', Georgia, serif;
+    font-style: italic;
+    font-size: 1.6rem;
+    color: #e8c9a0;
+  }
+  .blog-body :global(h2) {
     margin-top: 3rem;
     margin-bottom: 1rem;
   }
@@ -157,8 +170,9 @@ const faqSchema = d.faqs.length
     margin-bottom: 0.75rem;
   }
   @media (min-width: 768px) {
+    .social-h2,
     .blog-body :global(h2) {
-      font-size: 2.25rem;
+      font-size: 2rem;
     }
   }
   @media (max-width: 540px) {

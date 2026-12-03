@@ -15,6 +15,7 @@ const blog = defineCollection({
     category: z.string(),
     primaryKeyword: z.string(),
     keywords: z.array(z.string()).default([]),
+    hook: z.string().optional(),
     image: z.string().optional(),
     imageAlt: z.string().optional(),
     draft: z.boolean().default(false),

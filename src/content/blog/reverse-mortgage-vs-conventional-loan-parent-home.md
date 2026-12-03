@@ -12,7 +12,9 @@ keywords:
   - "FHA vs conventional with large down payment"
   - "using home sale proceeds to buy a home"
   - "seller credit rate buydown"
-imageAlt: "Joanna Perry, California mortgage broker"
+hook: "The best answer might not have been mine."
+image: "/images/blog/joanna-perry-living-room-keys.jpg"
+imageAlt: "Joanna Perry, California mortgage broker, seated in a living room holding house keys"
 faqs:
   - question: "Can a parent use a reverse mortgage to buy a new home?"
     answer: "Yes. A reverse mortgage for purchase lets a buyer 62 or older buy a primary residence with a larger down payment and no monthly principal and interest payment. Taxes, insurance, HOA dues and upkeep are still the buyer's responsibility."
