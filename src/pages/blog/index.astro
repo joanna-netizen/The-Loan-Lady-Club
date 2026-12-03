@@ -7,6 +7,25 @@ const posts = (await getCollection('blog', ({ data }) => !data.draft)).sort(
   (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
 );
 
+const SITE = 'https://loanladyclub.com';
+const blogSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Blog',
+  '@id': `${SITE}/blog#blog`,
+  name: 'The Loan Lady Club Blog',
+  url: `${SITE}/blog`,
+  description: 'Real client stories and plain-language mortgage education from Joanna Perry, California Mortgage Broker, NMLS 243348.',
+  publisher: { '@id': `${SITE}/#organization` },
+  author: { '@id': `${SITE}/joanna-perry#person` },
+  blogPost: posts.map((p) => ({
+    '@type': 'BlogPosting',
+    headline: p.data.title,
+    url: `${SITE}/blog/${p.id}`,
+    datePublished: p.data.pubDate.toISOString().slice(0, 10),
+    description: p.data.description,
+  })),
+};
+
 const DEFAULT_IMAGE = '/images/blog/joanna-perry-living-room-keys.jpg';
 const fmt = (date: Date) =>
   date.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
@@ -18,6 +37,7 @@ const fmt = (date: Date) =>
   canonical="https://loanladyclub.com/blog"
 >
   <Fragment slot="head">
+    <script type="application/ld+json" set:html={JSON.stringify(blogSchema)} />
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;800&family=Crimson+Text:ital@1&display=swap" rel="stylesheet" />
   </Fragment>
 
