@@ -12,6 +12,7 @@ const { post } = Astro.props;
 const { Content } = await render(post);
 const d = post.data;
 const hasFacebookEmbed = (post.body ?? '').includes('fb-post');
+const hasInstagramEmbed = (post.body ?? '').includes('instagram-media');
 
 const SITE = 'https://loanladyclub.com';
 const BOOKING_URL = 'https://link.theradcrm.com/widget/bookings/phone-meeting-joanna';
@@ -67,6 +68,7 @@ const faqSchema = d.faqs.length
 <Layout title={d.seoTitle} description={d.description} canonical={url} ogImage={image} ogType="article">
   <Fragment slot="head">
     {hasFacebookEmbed && <script is:inline async defer crossorigin="anonymous" src="https://connect.facebook.net/en_US/sdk.js#xfbml=1&version=v19.0"></script>}
+    {hasInstagramEmbed && <script is:inline async src="https://www.instagram.com/embed.js"></script>}
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;800&family=Crimson+Text:ital@1&display=swap" rel="stylesheet" />
     <script type="application/ld+json" set:html={JSON.stringify(articleSchema)} />
     {faqSchema && <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />}
