@@ -8,9 +8,11 @@ export interface Props {
   image: string;
   imageAlt: string;
   eyebrow?: string;
+  heroKicker?: string;
+  heroTitle?: string;
   headingTag?: 'h1' | 'h2';
 }
-const { title, hook, image, imageAlt, eyebrow, headingTag = 'h1' } = Astro.props;
+const { title, hook, image, imageAlt, eyebrow, heroKicker, heroTitle, headingTag = 'h1' } = Astro.props;
 const Heading = headingTag;
 const mobileSize = title.length > 40 ? 'text-[1.7rem]' : 'text-[2rem]';
 ---
@@ -22,8 +24,15 @@ const mobileSize = title.length > 40 ? 'text-[1.7rem]' : 'text-[2rem]';
     <div class="absolute inset-0 hero-shade"></div>
     <p class="absolute top-6 inset-x-0 text-center social-label">Joanna Perry&nbsp;&nbsp;|&nbsp;&nbsp;Mortgage Broker</p>
     <div class="absolute inset-x-0 bottom-0 px-6 pb-10 text-center">
-      {eyebrow && <p class="social-eyebrow mb-3">{eyebrow}</p>}
-      <Heading class={`social-headline ${mobileSize} leading-[1.08]`}>{title}</Heading>
+      {eyebrow && !heroTitle && <p class="social-eyebrow mb-3">{eyebrow}</p>}
+      {heroTitle ? (
+        <Heading class="social-headline">
+          {heroKicker && <span class="block social-kicker text-[0.95rem] mb-1">{heroKicker}</span>}
+          <span class="block text-[2.75rem] leading-[1.0]">{heroTitle}</span>
+        </Heading>
+      ) : (
+        <Heading class={`social-headline ${mobileSize} leading-[1.08]`}>{title}</Heading>
+      )}
       {hook && <p class="social-italic text-[1.6rem] mt-3">{hook}</p>}
     </div>
   </div>
@@ -33,7 +42,14 @@ const mobileSize = title.length > 40 ? 'text-[1.7rem]' : 'text-[2rem]';
     <div>
       <p class="social-label text-left">Joanna Perry&nbsp;&nbsp;|&nbsp;&nbsp;Mortgage Broker</p>
       {eyebrow && <p class="social-eyebrow mt-8">{eyebrow}</p>}
-      <Heading class="social-headline text-5xl leading-[1.05] mt-3">{title}</Heading>
+      {heroTitle ? (
+        <Heading class="social-headline mt-3">
+          {heroKicker && <span class="block social-kicker text-xl mb-2">{heroKicker}</span>}
+          <span class="block text-7xl leading-[1.0]">{heroTitle}</span>
+        </Heading>
+      ) : (
+        <Heading class="social-headline text-5xl leading-[1.05] mt-3">{title}</Heading>
+      )}
       {hook && <p class="social-italic text-4xl mt-5">{hook}</p>}
     </div>
     <div class="relative aspect-[4/5] overflow-hidden rounded-sm shadow-2xl">
@@ -69,6 +85,11 @@ const mobileSize = title.length > 40 ? 'text-[1.7rem]' : 'text-[2rem]';
     text-transform: uppercase;
     color: #fff;
     text-shadow: 0 2px 12px rgba(0, 0, 0, 0.45);
+  }
+  .social-kicker {
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    color: rgba(255, 255, 255, 0.92);
   }
   .social-italic {
     font-family: 'Crimson Text', Georgia, serif;

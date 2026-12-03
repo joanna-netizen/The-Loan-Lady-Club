@@ -14,6 +14,8 @@ keywords:
   - "multigenerational home buying"
   - "co-borrower income"
 hook: "No score is not bad credit."
+heroKicker: "Buying a home with"
+heroTitle: "No credit score"
 image: "/images/blog/joanna-perry-hand-on-hip-cap.jpg"
 imageAlt: "Joanna Perry, California mortgage broker, smiling with her hand on her hip in a black Loan Lady Club cap"
 draft: false
