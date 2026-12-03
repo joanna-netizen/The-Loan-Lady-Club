@@ -11,8 +11,9 @@ export interface Props {
   heroKicker?: string;
   heroTitle?: string;
   headingTag?: 'h1' | 'h2';
+  showLabel?: boolean;
 }
-const { title, hook, image, imageAlt, eyebrow, heroKicker, heroTitle, headingTag = 'h1' } = Astro.props;
+const { title, hook, image, imageAlt, eyebrow, heroKicker, heroTitle, headingTag = 'h1', showLabel = true } = Astro.props;
 const Heading = headingTag;
 const mobileSize = title.length > 40 ? 'text-[1.7rem]' : 'text-[2rem]';
 ---
@@ -22,7 +23,7 @@ const mobileSize = title.length > 40 ? 'text-[1.7rem]' : 'text-[2rem]';
   <div class="md:hidden relative aspect-[4/5] overflow-hidden">
     <img src={image} alt={imageAlt} class="absolute inset-0 w-full h-full object-cover object-top" />
     <div class="absolute inset-0 hero-shade"></div>
-    <p class="absolute top-6 inset-x-0 text-center social-label">Joanna Perry&nbsp;&nbsp;|&nbsp;&nbsp;Mortgage Broker</p>
+    {showLabel && <p class="absolute top-6 inset-x-0 text-center social-label">Joanna Perry&nbsp;&nbsp;|&nbsp;&nbsp;Mortgage Broker</p>}
     <div class="absolute inset-x-0 bottom-0 px-6 pb-10 text-center">
       {eyebrow && !heroTitle && <p class="social-eyebrow mb-3">{eyebrow}</p>}
       {heroTitle ? (
