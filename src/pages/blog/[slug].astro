@@ -228,6 +228,19 @@ const faqSchema = d.faqs.length
     display: flex;
     justify-content: center;
     margin: 2rem 0 2.5rem;
+    max-width: 100%;
+    overflow: hidden;
+  }
+  .blog-body :global(.social-embed > *) {
+    width: 100%;
+    max-width: 500px;
+  }
+  @media (max-width: 540px) {
+    .blog-body :global(.social-embed) {
+      margin-left: -1.5rem;
+      margin-right: -1.5rem;
+      max-width: none;
+    }
   }
   .blog-body :global(blockquote) {
     border-left: 3px solid #b8860b;
