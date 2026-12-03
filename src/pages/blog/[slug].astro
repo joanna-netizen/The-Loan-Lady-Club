@@ -11,6 +11,7 @@ export async function getStaticPaths() {
 const { post } = Astro.props;
 const { Content } = await render(post);
 const d = post.data;
+const hasFacebookEmbed = (post.body ?? '').includes('fb-post');
 
 const SITE = 'https://loanladyclub.com';
 const BOOKING_URL = 'https://link.theradcrm.com/widget/bookings/phone-meeting-joanna';
@@ -65,12 +66,14 @@ const faqSchema = d.faqs.length
 
 <Layout title={d.seoTitle} description={d.description} canonical={url} ogImage={image} ogType="article">
   <Fragment slot="head">
+    {hasFacebookEmbed && <script is:inline async defer crossorigin="anonymous" src="https://connect.facebook.net/en_US/sdk.js#xfbml=1&version=v19.0"></script>}
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;800&family=Crimson+Text:ital@1&display=swap" rel="stylesheet" />
     <script type="application/ld+json" set:html={JSON.stringify(articleSchema)} />
     {faqSchema && <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />}
   </Fragment>
 
   <article class="bg-white">
+    {hasFacebookEmbed && <div id="fb-root"></div>}
     <BlogHero title={d.title} hook={d.hook} image={image} imageAlt={d.imageAlt ?? 'Joanna Perry, California mortgage broker'} eyebrow={d.category} />
     <div class="border-b border-warm-taupe bg-warm-cream">
       <p class="max-w-3xl mx-auto px-6 py-4 text-sm text-charcoal/70">
@@ -218,6 +221,11 @@ const faqSchema = d.faqs.length
     border: 1px solid #e8e2d9;
     padding: 0.75rem 1rem;
     vertical-align: top;
+  }
+  .blog-body :global(.social-embed) {
+    display: flex;
+    justify-content: center;
+    margin: 2rem 0 2.5rem;
   }
   .blog-body :global(blockquote) {
     border-left: 3px solid #b8860b;

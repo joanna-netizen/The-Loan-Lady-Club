@@ -48,6 +48,10 @@ But the pre-approval was for FHA financing only. And they had good credit and 50
 
 When I told her we would look at every option, including ones that weren't mine, I heard her exhale before she said a word.
 
+<div class="social-embed">
+  <div class="fb-post" data-href="https://www.facebook.com/permalink.php?story_fbid=pfbid0hvgvPJdsLM8acGTQevyARVYTHRHY8HwU3dwpQ4vJdpnyS5kpSyvg8EFsZ3GHotEpl&amp;id=100041453576562" data-width="500" data-show-text="true"></div>
+</div>
+
 ## What was this family actually trying to do?
 
 Most buyers come to me focused on a purchase price. This family was focused on something bigger.
