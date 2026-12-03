@@ -2,6 +2,7 @@
 import { getCollection, render } from 'astro:content';
 import Layout from '../../layouts/Layout.astro';
 import BlogHero from '../../components/BlogHero.astro';
+import BlogSubscribe from '../../components/BlogSubscribe.astro';
 
 export async function getStaticPaths() {
   const posts = await getCollection('blog', ({ data }) => !data.draft);
@@ -151,6 +152,8 @@ const faqSchema = d.faqs.length
         </div>
       </section>
     )}
+
+    <BlogSubscribe />
 
     <section class="bg-charcoal text-warm-cream">
       <div class="max-w-3xl mx-auto px-6 py-14 text-center">
