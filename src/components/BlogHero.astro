@@ -27,7 +27,7 @@ const mobileSize = title.length > 40 ? 'text-[1.7rem]' : 'text-[2rem]';
       {eyebrow && !heroTitle && <p class="social-eyebrow mb-3">{eyebrow}</p>}
       {heroTitle ? (
         <Heading class="social-headline">
-          {heroKicker && <span class="block social-kicker text-[0.95rem] mb-1">{heroKicker}</span>}
+          {heroKicker && <span class="block social-kicker text-[0.95rem] mb-1">{heroKicker}</span>}{" "}
           <span class="block text-[2.75rem] leading-[1.0]">{heroTitle}</span>
         </Heading>
       ) : (
@@ -44,7 +44,7 @@ const mobileSize = title.length > 40 ? 'text-[1.7rem]' : 'text-[2rem]';
       {eyebrow && <p class="social-eyebrow mt-8">{eyebrow}</p>}
       {heroTitle ? (
         <Heading class="social-headline mt-3">
-          {heroKicker && <span class="block social-kicker text-xl mb-2">{heroKicker}</span>}
+          {heroKicker && <span class="block social-kicker text-xl mb-2">{heroKicker}</span>}{" "}
           <span class="block text-7xl leading-[1.0]">{heroTitle}</span>
         </Heading>
       ) : (
