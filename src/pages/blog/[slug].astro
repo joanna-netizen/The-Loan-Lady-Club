@@ -104,7 +104,7 @@ const faqSchema = d.faqs.length
 
   <article class="bg-white">
     {hasFacebookEmbed && <div id="fb-root"></div>}
-    <BlogHero title={d.title} hook={d.hook} image={image} imageAlt={d.imageAlt ?? 'Joanna Perry, California mortgage broker'} eyebrow={d.category} />
+    <BlogHero title={d.title} hook={d.hook} image={image} imageAlt={d.imageAlt ?? 'Joanna Perry, California mortgage broker'} eyebrow={d.category} heroKicker={d.heroKicker} heroTitle={d.heroTitle} />
     <div class="border-b border-warm-taupe bg-warm-cream">
       <p class="max-w-3xl mx-auto px-6 py-4 text-sm text-charcoal/70">
         <a href="/blog" class="text-warm-gold font-medium hover:underline">Blog</a>

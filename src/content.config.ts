@@ -16,6 +16,9 @@ const blog = defineCollection({
     primaryKeyword: z.string(),
     keywords: z.array(z.string()).default([]),
     hook: z.string().optional(),
+    // Optional short headline for the photo header: a small kicker line above one big phrase.
+    heroKicker: z.string().optional(),
+    heroTitle: z.string().optional(),
     image: z.string().optional(),
     imageAlt: z.string().optional(),
     draft: z.boolean().default(false),
