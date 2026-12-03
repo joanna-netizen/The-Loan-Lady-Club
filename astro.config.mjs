@@ -10,7 +10,7 @@ export default defineConfig({
   redirects: {
     '/home/home-loan-options/': '/loan-products',
     '/now-tell-me-about-you/': '/contact',
-    '/home/blog-posts/': '/',
+    '/home/blog-posts/': '/blog',
     '/home/about/': '/about',
     '/tag/home-buying-guide-2026/': '/',
     '/tag/cash-needed-to-buy-a-home/': '/',

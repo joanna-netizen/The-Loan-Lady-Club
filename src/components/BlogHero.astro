@@ -1,0 +1,80 @@
+---
+// Photo-first hero for blog pages, styled like the Loan Lady Club social carousels:
+// small caps label, Montserrat ExtraBold all-caps headline, Crimson Text italic second line,
+// text over a darkened photo of Joanna (over her body, never her face).
+export interface Props {
+  title: string;
+  hook?: string;
+  image: string;
+  imageAlt: string;
+  eyebrow?: string;
+  headingTag?: 'h1' | 'h2';
+}
+const { title, hook, image, imageAlt, eyebrow, headingTag = 'h1' } = Astro.props;
+const Heading = headingTag;
+const mobileSize = title.length > 40 ? 'text-[1.7rem]' : 'text-[2rem]';
+---
+
+<section class="blog-hero bg-[#1f1b19] text-white">
+  <!-- Mobile: full-bleed photo, text over the lower half -->
+  <div class="md:hidden relative aspect-[4/5] overflow-hidden">
+    <img src={image} alt={imageAlt} class="absolute inset-0 w-full h-full object-cover object-top" />
+    <div class="absolute inset-0 hero-shade"></div>
+    <p class="absolute top-6 inset-x-0 text-center social-label">Joanna Perry&nbsp;&nbsp;|&nbsp;&nbsp;Mortgage Broker</p>
+    <div class="absolute inset-x-0 bottom-0 px-6 pb-10 text-center">
+      {eyebrow && <p class="social-eyebrow mb-3">{eyebrow}</p>}
+      <Heading class={`social-headline ${mobileSize} leading-[1.08]`}>{title}</Heading>
+      {hook && <p class="social-italic text-[1.6rem] mt-3">{hook}</p>}
+    </div>
+  </div>
+
+  <!-- Desktop: text left, photo card right -->
+  <div class="hidden md:grid max-w-6xl mx-auto px-10 py-16 grid-cols-[1.15fr_1fr] gap-14 items-center">
+    <div>
+      <p class="social-label text-left">Joanna Perry&nbsp;&nbsp;|&nbsp;&nbsp;Mortgage Broker</p>
+      {eyebrow && <p class="social-eyebrow mt-8">{eyebrow}</p>}
+      <Heading class="social-headline text-5xl leading-[1.05] mt-3">{title}</Heading>
+      {hook && <p class="social-italic text-4xl mt-5">{hook}</p>}
+    </div>
+    <div class="relative aspect-[4/5] overflow-hidden rounded-sm shadow-2xl">
+      <img src={image} alt={imageAlt} class="absolute inset-0 w-full h-full object-cover object-top" />
+    </div>
+  </div>
+</section>
+
+<style>
+  .hero-shade {
+    background: linear-gradient(to bottom, rgba(20, 16, 14, 0.1) 0%, rgba(20, 16, 14, 0.05) 30%, rgba(20, 16, 14, 0.75) 62%, rgba(20, 16, 14, 0.92) 100%);
+  }
+  .social-label {
+    font-family: 'Montserrat', 'Inter', sans-serif;
+    font-weight: 500;
+    font-size: 0.75rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.92);
+    text-shadow: 0 1px 6px rgba(0, 0, 0, 0.45);
+  }
+  .social-eyebrow {
+    font-family: 'Montserrat', 'Inter', sans-serif;
+    font-weight: 600;
+    font-size: 0.75rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: #d9b45a;
+  }
+  .social-headline {
+    font-family: 'Montserrat', 'Inter', sans-serif;
+    font-weight: 800;
+    text-transform: uppercase;
+    color: #fff;
+    text-shadow: 0 2px 12px rgba(0, 0, 0, 0.45);
+  }
+  .social-italic {
+    font-family: 'Crimson Text', Georgia, serif;
+    font-style: italic;
+    line-height: 1.2;
+    color: #fff;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.4);
+  }
+</style>
