@@ -27,24 +27,51 @@ const displayDate = d.pubDate.toLocaleDateString('en-US', {
   timeZone: 'UTC',
 });
 
+const AUTHOR = {
+  '@type': 'Person',
+  '@id': `${SITE}/joanna-perry#person`,
+  name: 'Joanna Perry',
+  jobTitle: 'California Mortgage Broker',
+  url: `${SITE}/joanna-perry`,
+  identifier: 'NMLS 243348',
+  worksFor: { '@id': `${SITE}/#organization` },
+  knowsAbout: ['Mortgage loans', 'FHA loans', 'VA loans', 'Conventional loans', 'CalHFA programs', 'Jumbo loans', 'DSCR investor loans', 'Bridge loans', 'Renovation loans', 'Reverse mortgages', 'First-time homebuyers'],
+  sameAs: [
+    'https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/243348',
+    'https://www.linkedin.com/in/joanna-perry/',
+    'https://www.instagram.com/theloanladyjoanna/',
+    'https://www.facebook.com/JoLoanLady',
+    'https://www.facebook.com/JoannaLoanLady/',
+    'https://www.experience.com/reviews/joanna-perry-192416',
+    'https://www.homesforheroes.com/affiliate/joanna-perry/',
+  ],
+};
+
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: SITE },
+    { '@type': 'ListItem', position: 2, name: 'Blog', item: `${SITE}/blog` },
+    { '@type': 'ListItem', position: 3, name: d.title, item: url },
+  ],
+};
+
 const articleSchema = {
   '@context': 'https://schema.org',
   '@type': 'Article',
   headline: d.title,
   description: d.description,
-  author: {
-    '@type': 'Person',
-    name: 'Joanna Perry',
-    jobTitle: 'California Mortgage Broker',
-    url: `${SITE}/joanna-perry`,
-    identifier: 'NMLS 243348',
-  },
+  author: AUTHOR,
   publisher: {
     '@type': 'Organization',
+    '@id': `${SITE}/#organization`,
     name: 'The Loan Lady Club',
     url: SITE,
     logo: { '@type': 'ImageObject', url: `${SITE}/images/loan-lady-logo-black.png` },
   },
+  about: d.keywords.map((k) => ({ '@type': 'Thing', name: k })),
+  inLanguage: 'en-US',
   datePublished: published,
   dateModified: modified,
   mainEntityOfPage: { '@type': 'WebPage', '@id': url },
@@ -71,6 +98,7 @@ const faqSchema = d.faqs.length
     {hasInstagramEmbed && <script is:inline async src="https://www.instagram.com/embed.js"></script>}
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;800&family=Crimson+Text:ital@1&display=swap" rel="stylesheet" />
     <script type="application/ld+json" set:html={JSON.stringify(articleSchema)} />
+    <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
     {faqSchema && <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />}
   </Fragment>
 
@@ -90,6 +118,22 @@ const faqSchema = d.faqs.length
     <div class="blog-body max-w-3xl mx-auto px-6 py-12">
       <Content />
     </div>
+
+    <section class="max-w-3xl mx-auto px-6 pb-12">
+      <div class="flex flex-col sm:flex-row gap-5 items-start bg-warm-cream border border-warm-taupe rounded-sm p-6">
+        <img src="/images/joanna-perry-mortgage-broker-sacramento-loan-lady-club-headshot.jpg" alt="Joanna Perry" class="w-20 h-20 rounded-full object-cover flex-shrink-0" loading="lazy" />
+        <div>
+          <p class="text-xs tracking-widest uppercase text-warm-gold font-semibold">About the author</p>
+          <p class="mt-2 text-lg font-medium text-charcoal">Joanna Perry, California Mortgage Broker, NMLS 243348</p>
+          <p class="mt-2 text-charcoal/80 leading-relaxed">
+            Joanna Perry is the founder of The Loan Lady Club, a mortgage brokerage in Citrus Heights serving homebuyers and homeowners across California.
+            With more than 15 years in California mortgage lending, she works with FHA, VA, conventional, CalHFA, jumbo, DSCR, bridge and renovation loans,
+            and teaches every client their options side by side before they commit to anything.
+          </p>
+          <a href="/joanna-perry" class="inline-block mt-3 text-warm-gold font-medium hover:underline">More about Joanna</a>
+        </div>
+      </div>
+    </section>
 
     {d.faqs.length > 0 && (
       <section class="max-w-3xl mx-auto px-6 pb-12">
