@@ -1,0 +1,47 @@
+---
+import { getCollection } from 'astro:content';
+import Layout from '../../layouts/Layout.astro';
+
+const posts = (await getCollection('blog', ({ data }) => !data.draft)).sort(
+  (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
+);
+
+const fmt = (date: Date) =>
+  date.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
+---
+
+<Layout
+  title="Mortgage Education Blog | The Loan Lady Club"
+  description="Real client stories and plain-language mortgage education from Joanna Perry, a California mortgage broker. Learn how loan options compare before you commit."
+  canonical="https://loanladyclub.com/blog"
+>
+  <section class="bg-warm-cream border-b border-warm-taupe">
+    <div class="max-w-5xl mx-auto px-6 py-16 md:py-20 text-center">
+      <p class="text-xs tracking-widest uppercase text-warm-gold font-medium">Where lending meets education</p>
+      <h1 class="font-heading text-4xl md:text-5xl text-charcoal mt-4 leading-tight">The Loan Lady Club Blog</h1>
+      <p class="mt-5 max-w-2xl mx-auto text-lg text-charcoal/80 leading-relaxed">
+        Real client stories and plain-language explanations, so you understand your options before you commit to anything.
+      </p>
+    </div>
+  </section>
+
+  <section class="max-w-5xl mx-auto px-6 py-14">
+    {posts.length === 0 ? (
+      <p class="text-center text-charcoal/70">New posts are on the way.</p>
+    ) : (
+      <div class="grid gap-8 md:grid-cols-2">
+        {posts.map((post) => (
+          <a
+            href={`/blog/${post.id}`}
+            class="block bg-white border border-warm-taupe rounded-sm p-8 hover:border-warm-gold transition"
+          >
+            <p class="text-xs tracking-widest uppercase text-warm-gold font-medium">{post.data.category}</p>
+            <h2 class="font-heading text-2xl text-charcoal mt-3 leading-snug">{post.data.title}</h2>
+            <p class="mt-4 text-charcoal/80 leading-relaxed">{post.data.excerpt}</p>
+            <p class="mt-6 text-sm text-charcoal/60">{fmt(post.data.pubDate)}</p>
+          </a>
+        ))}
+      </div>
+    )}
+  </section>
+</Layout>
