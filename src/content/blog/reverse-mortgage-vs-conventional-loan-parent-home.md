@@ -68,7 +68,7 @@ For a parent on a fixed income, that can be a strong fit. It frees up monthly ca
 
 I can offer reverse mortgages. But I choose to refer those clients to a loan officer who specializes in reverse mortgages and writes nothing else. It's a specialized product, and a family making this decision deserves someone who works with it every day.
 
-So after our Step 1 consultation (a structured 30-minute phone call), I connected the daughter with a reverse mortgage specialist I trust. They walked through how the product works, what it would cost, and what it would mean for the family's equity later.
+So after our [Step 1 consultation](https://link.theradcrm.com/widget/bookings/phone-meeting-joanna) (a structured 30-minute phone call), I connected the daughter with a reverse mortgage specialist I trust. They walked through how the product works, what it would cost, and what it would mean for the family's equity later.
 
 On paper, it looked like the right fit. But the equity position from the sale of mom's prior home came up just short of what the program required for this purchase.
 
@@ -76,7 +76,7 @@ That isn't a failure. It's information. Now the family could make the next decis
 
 ## Why wasn't FHA the right answer here?
 
-FHA is a government-insured loan. It's a great program for many buyers, especially those with smaller down payments or credit that is still being rebuilt.
+[FHA](/loan-products) is a government-insured loan. It's a great program for many buyers, especially those with smaller down payments or credit that is still being rebuilt.
 
 But FHA comes with mortgage insurance, which protects the lender, not the borrower. FHA charges an upfront mortgage insurance premium. It also charges monthly mortgage insurance, and even with a large down payment, that monthly premium typically lasts 11 years.
 
@@ -106,7 +106,7 @@ Every buydown depends on the loan, the pricing that day, and the size of the cre
 
 ## Reverse mortgage vs. conventional: how to compare them for a parent
 
-If your family is weighing these two options, here's how I walk through it.
+If your family is weighing these two options, here's how I walk through it. In a [Buyer's Edge session](/buyers-edge), I lay out every option side by side with real numbers.
 
 | Question | Reverse mortgage for purchase | Conventional loan |
 | --- | --- | --- |
