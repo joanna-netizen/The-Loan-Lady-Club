@@ -3,7 +3,7 @@ title: "How to Compare Loan Estimates: What a Second Opinion Found"
 seoTitle: "How to Compare Loan Estimates, Line by Line"
 description: "How to compare Loan Estimates like a mortgage broker: check Section A, the APR, and match every fee to your purchase contract. A real buyer's story."
 excerpt: "She felt guilty asking a third lender for a second opinion. One hour later, she knew exactly what her quote was missing and why it mattered."
-pubDate: 2026-12-04
+pubDate: 2026-12-03
 category: "Buying a Home"
 primaryKeyword: "how to compare loan estimates"
 keywords:
