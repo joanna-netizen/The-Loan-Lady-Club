@@ -64,6 +64,10 @@ Without his income, the numbers did not work. They were worried they would not b
 
 Their real estate agent suggested they get a second opinion. That is how they found me.
 
+<div class="social-embed">
+  <div class="fb-post" data-href="https://www.facebook.com/permalink.php?story_fbid=pfbid02HP8qoFKqxvaboYABLySx23wJTre9XkGQoAxPW4zgg3LBsah34TzRQmsDD6MPDHSkl&amp;id=100041453576562" data-width="" data-show-text="true"></div>
+</div>
+
 ## Is no credit score the same as bad credit?
 
 No. Bad credit means there is a credit history, and it shows problems like late payments or collections. No credit score means there is not enough history for the bureaus to calculate a number.
@@ -120,3 +124,7 @@ Paying cash is a responsible habit. It just leaves no paper trail, and a paper t
 If someone in your household has been told their income cannot count because they have no credit score, a second opinion is worth having. The first step is a [30-minute phone consultation](https://link.theradcrm.com/widget/bookings/phone-meeting-joanna). There is no credit pull and no obligation. We talk through what you pay each month, who in the household is working, and what a comfortable payment looks like for you.
 
 If it makes sense to move forward from there, you will see every loan option side by side, with itemized numbers on each one, in a [Buyer's Edge](/buyers-edge) session before any credit is pulled.
+
+<div class="social-embed">
+  <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DglYsctk6Xw/" data-instgrm-version="14" style="max-width:500px; width:100%;"><a href="https://www.instagram.com/p/DglYsctk6Xw/">See the story in 8 slides on Instagram</a></blockquote>
+</div>
