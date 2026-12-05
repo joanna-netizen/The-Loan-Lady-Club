@@ -95,7 +95,6 @@ const faqSchema = d.faqs.length
 <Layout title={d.seoTitle} description={d.description} canonical={url} ogImage={image} ogType="article">
   <Fragment slot="head">
     {hasFacebookEmbed && <script is:inline async defer crossorigin="anonymous" src="https://connect.facebook.net/en_US/sdk.js#xfbml=1&version=v19.0"></script>}
-    {hasInstagramEmbed && <script is:inline async src="https://www.instagram.com/embed.js"></script>}
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;800&family=Crimson+Text:ital@1&display=swap" rel="stylesheet" />
     <script type="application/ld+json" set:html={JSON.stringify(articleSchema)} />
     <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
@@ -184,6 +183,22 @@ const faqSchema = d.faqs.length
       </p>
     </footer>
   </article>
+  {hasInstagramEmbed && (
+    <Fragment>
+      {/* Loaded after the post body so the embed always finds the carousel; then asked to process it once more as a safety net. */}
+      <script is:inline async src="https://www.instagram.com/embed.js"></script>
+      <script is:inline>
+        (function () {
+          var tries = 0;
+          var timer = setInterval(function () {
+            tries++;
+            if (window.instgrm && window.instgrm.Embeds) { window.instgrm.Embeds.process(); clearInterval(timer); }
+            else if (tries > 40) { clearInterval(timer); }
+          }, 250);
+        })();
+      </script>
+    </Fragment>
+  )}
 </Layout>
 
 <style>
@@ -285,6 +300,23 @@ const faqSchema = d.faqs.length
       margin-right: -1.5rem;
       max-width: none;
     }
+  }
+  /* Shown only if Instagram's embed can't load (for example a browser that blocks it): a tidy link card instead of a quote. */
+  .blog-body :global(.social-embed blockquote.instagram-media) {
+    border: 1px solid #e8e2d9;
+    background: #f5f0e8;
+    border-radius: 4px;
+    padding: 1.25rem 1rem;
+    margin: 0;
+    text-align: center;
+    font-family: 'Inter', sans-serif;
+    font-style: normal;
+    font-size: 1rem;
+  }
+  .blog-body :global(.social-embed blockquote.instagram-media a) {
+    color: #b8860b;
+    font-weight: 600;
+    text-decoration: none;
   }
   .blog-body :global(blockquote) {
     border-left: 3px solid #b8860b;
