@@ -13,7 +13,7 @@ export interface Props {
 const {
   title,
   description,
-  canonical = Astro.url.href,
+  canonical = Astro.url.href.replace(/(.)\/$/, '$1').replace(/^(https:\/\/[^/]+)$/, '$1/'),
   ogImage = '/images/joanna-perry-mortgage-broker-sacramento-loan-lady-club-headshot.jpg',
   ogType = 'website',
 } = Astro.props;
