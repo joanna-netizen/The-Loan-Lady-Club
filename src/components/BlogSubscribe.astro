@@ -3,11 +3,11 @@
 // The form itself is a RAD (Lead Connector) form, embedded the same way as the
 // contact page form. Subscribers land in RAD with the "Blog Subscriber" tag.
 //
-// To connect it: build the form in RAD, then paste its form ID below.
-// Until an ID is set, previews show a dashed placeholder box and the live
-// site hides the form box (the RSS link still shows).
-const RAD_BLOG_FORM_ID = '';
-const FORM_HEIGHT = 420;
+// RAD form "Blog Subscribe" (built by Pedro, Dec 4, 2026). To swap forms,
+// paste the new form ID below. If the ID is ever blank, previews show a
+// dashed placeholder and the live site hides the form box.
+const RAD_BLOG_FORM_ID = 'pOAx3DLS5PbJ2Izzu85C';
+const FORM_HEIGHT = 434;
 
 const isProduction = process.env.VERCEL_ENV === 'production';
 const showPlaceholder = !RAD_BLOG_FORM_ID && !isProduction;
@@ -44,6 +44,8 @@ const { tone = 'cream' } = Astro.props;
           data-height={FORM_HEIGHT}
           data-layout-iframe-id={`inline-${RAD_BLOG_FORM_ID}`}
           data-form-id={RAD_BLOG_FORM_ID}
+          data-cookie-consent="true"
+          data-cookie-consent-provider="auto"
           title="Get new blog posts by email"
           loading="lazy"
         ></iframe>
