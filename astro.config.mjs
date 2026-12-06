@@ -6,6 +6,8 @@ import sitemap from '@astrojs/sitemap';
 export default defineConfig({
   site: 'https://loanladyclub.com',
   output: 'static',
+  // One address per page, no trailing slash. Matches canonicals, RSS, llms.txt and internal links.
+  trailingSlash: 'never',
   integrations: [tailwind(), sitemap()],
   redirects: {
     '/home/home-loan-options/': '/loan-products',
