@@ -4,6 +4,51 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/home/home-loan-options",
+      "destination": "/loan-products",
+      "permanent": true
+    },
+    {
+      "source": "/now-tell-me-about-you",
+      "destination": "/contact",
+      "permanent": true
+    },
+    {
+      "source": "/home/blog-posts",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/home/about",
+      "destination": "/about",
+      "permanent": true
+    },
+    {
+      "source": "/tag/home-buying-guide-2026",
+      "destination": "/first-time-buyers",
+      "permanent": true
+    },
+    {
+      "source": "/tag/cash-needed-to-buy-a-home",
+      "destination": "/first-time-buyers",
+      "permanent": true
+    },
+    {
+      "source": "/funded-6-20-25",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/invest/worksheets",
+      "destination": "/investment-properties",
+      "permanent": true
+    },
+    {
+      "source": "/home/mortgage-calculator",
+      "destination": "/buyers-edge",
+      "permanent": true
+    },
+    {
       "source": "/invest",
       "destination": "/investment-properties",
       "permanent": true
