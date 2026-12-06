@@ -1,0 +1,86 @@
+---
+// "Get the monthly roundup" email section, shown on /blog and at the end of every post.
+// The form itself is a RAD (Lead Connector) form, embedded the same way as the
+// contact page form. Subscribers land in RAD with the "Blog Subscriber" tag.
+//
+// RAD form "Blog Subscribe" (built by Pedro, Dec 4, 2026). To swap forms,
+// paste the new form ID below. If the ID is ever blank, previews show a
+// dashed placeholder and the live site hides the form box.
+const RAD_BLOG_FORM_ID = 'pOAx3DLS5PbJ2Izzu85C';
+const FORM_HEIGHT = 434;
+
+const isProduction = process.env.VERCEL_ENV === 'production';
+const showPlaceholder = !RAD_BLOG_FORM_ID && !isProduction;
+
+interface Props {
+  tone?: 'cream' | 'white';
+}
+const { tone = 'cream' } = Astro.props;
+---
+
+<section class={tone === 'cream' ? 'bg-warm-cream border-y border-warm-taupe' : 'bg-white'} id="subscribe">
+  <div class="max-w-3xl mx-auto px-6 py-14 text-center">
+    <h2 class="subscribe-h2">Get the monthly roundup</h2>
+    <p class="subscribe-italic mt-2">One email a month. Every new post in one place.</p>
+    <p class="mt-4 text-charcoal/80 leading-relaxed max-w-xl mx-auto">
+      Once a month, I'll send you one email with every post I published that month.
+      No daily notifications. You can unsubscribe anytime.
+    </p>
+
+    {RAD_BLOG_FORM_ID && (
+      <div class="mt-8 max-w-md mx-auto text-left">
+        <iframe
+          src={`https://link.theradcrm.com/widget/form/${RAD_BLOG_FORM_ID}`}
+          style={`width:100%;height:${FORM_HEIGHT}px;border:none;border-radius:3px`}
+          id={`inline-${RAD_BLOG_FORM_ID}`}
+          data-layout="{'id':'INLINE'}"
+          data-trigger-type="alwaysShow"
+          data-trigger-value=""
+          data-activation-type="alwaysActivated"
+          data-activation-value=""
+          data-deactivation-type="neverDeactivate"
+          data-deactivation-value=""
+          data-form-name="Blog Subscribe"
+          data-height={FORM_HEIGHT}
+          data-layout-iframe-id={`inline-${RAD_BLOG_FORM_ID}`}
+          data-form-id={RAD_BLOG_FORM_ID}
+          data-cookie-consent="true"
+          data-cookie-consent-provider="auto"
+          title="Get the monthly blog roundup by email"
+        ></iframe>
+      </div>
+    )}
+
+    {showPlaceholder && (
+      <div class="mt-8 max-w-md mx-auto border-2 border-dashed border-warm-gold/60 rounded-sm p-8 text-charcoal/60 text-sm">
+        Preview only: the RAD sign-up form (first name and email) will appear here once its form ID is added.
+      </div>
+    )}
+
+    <p class="mt-6 text-sm text-charcoal/60">
+      Use a feed reader? Follow the <a href="/rss.xml" class="text-warm-gold font-medium hover:underline">RSS feed</a>.
+    </p>
+  </div>
+</section>
+
+{RAD_BLOG_FORM_ID && <script is:inline src="https://link.theradcrm.com/js/form_embed.js"></script>}
+
+<style>
+  .subscribe-h2 {
+    font-family: 'Montserrat', 'Inter', sans-serif;
+    font-weight: 800;
+    font-size: 1.75rem;
+    line-height: 1.15;
+    text-transform: uppercase;
+    color: #2C2C2C;
+  }
+  .subscribe-italic {
+    font-family: 'Crimson Text', Georgia, serif;
+    font-style: italic;
+    font-size: 1.35rem;
+    color: #2C2C2C;
+  }
+  @media (max-width: 540px) {
+    .subscribe-h2 { font-size: 1.4rem; }
+  }
+</style>

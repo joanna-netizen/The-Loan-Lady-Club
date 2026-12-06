@@ -38,6 +38,7 @@ The first step is a free 30-minute phone consultation, with no credit pull: http
 - [Self-employed borrowers](${SITE}/self-employed)
 - [Investment properties](${SITE}/investment-properties)
 - [Digital HELOC](${SITE}/heloc)
+- [Blog RSS feed](${SITE}/rss.xml)
 - [Refinancing](${SITE}/refinancing)
 - [Contact](${SITE}/contact)
 - [Blog](${SITE}/blog)
