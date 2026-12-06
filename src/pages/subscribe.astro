@@ -1,0 +1,194 @@
+---
+import { getCollection } from 'astro:content';
+import Layout from '../layouts/Layout.astro';
+import BlogHero from '../components/BlogHero.astro';
+import BlogSubscribe from '../components/BlogSubscribe.astro';
+
+// /subscribe: the shareable sign-up page for The Monthly Roundup email.
+// Built as a real page (not just a form) so search engines and AI assistants
+// have something to understand and quote: a direct answer, latest posts, FAQ.
+
+const SITE = 'https://loanladyclub.com';
+const BOOKING_URL = 'https://link.theradcrm.com/widget/bookings/phone-meeting-joanna';
+
+const latest = (await getCollection('blog', ({ data }) => !data.draft))
+  .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
+  .slice(0, 3);
+
+const fmt = (date: Date) =>
+  date.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
+
+const faqs = [
+  {
+    question: 'What is The Monthly Roundup from The Loan Lady Club?',
+    answer:
+      'The Monthly Roundup is a free email from Joanna Perry, California Mortgage Broker (NMLS 243348) at The Loan Lady Club. On the first Tuesday of each month, it sends every blog post she published the month before. Each post is a real client story about buying, refinancing or investing in a California home, explained in plain language.',
+  },
+  {
+    question: 'How often will I get emails?',
+    answer:
+      'Once a month. You get one welcome email when you sign up, then one roundup on the first Tuesday of each month. There are no daily or per-post notifications.',
+  },
+  {
+    question: 'Does signing up check my credit or start a loan application?',
+    answer:
+      'No. The sign-up only asks for your first name and email. No credit is pulled and no application is started. If you want to talk about your own situation, the first step is a separate 30-minute phone consultation, which also has no credit pull.',
+  },
+  {
+    question: 'Who is The Monthly Roundup for?',
+    answer:
+      'It is written for California homebuyers and homeowners who want to understand their loan options before committing to anything. That includes first-time buyers, veterans, self-employed borrowers, real estate investors and families helping a parent buy or move.',
+  },
+  {
+    question: 'Is it free, and can I unsubscribe?',
+    answer:
+      'Yes, it is free. Every email includes an unsubscribe link, and you can leave the list at any time.',
+  },
+];
+
+const pageSchema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebPage',
+      '@id': `${SITE}/subscribe#webpage`,
+      url: `${SITE}/subscribe`,
+      name: 'The Monthly Roundup: Mortgage Blog Email by Joanna Perry',
+      description:
+        'Sign up for The Monthly Roundup, a free monthly email from Joanna Perry, California Mortgage Broker (NMLS 243348), with every new blog post from the month before.',
+      isPartOf: { '@id': `${SITE}/blog#blog` },
+      author: { '@id': `${SITE}/joanna-perry#person` },
+      publisher: { '@id': `${SITE}/#organization` },
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': `${SITE}/subscribe#faq`,
+      mainEntity: faqs.map((f) => ({
+        '@type': 'Question',
+        name: f.question,
+        acceptedAnswer: { '@type': 'Answer', text: f.answer },
+      })),
+    },
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE}/` },
+        { '@type': 'ListItem', position: 2, name: 'Blog', item: `${SITE}/blog` },
+        { '@type': 'ListItem', position: 3, name: 'The Monthly Roundup', item: `${SITE}/subscribe` },
+      ],
+    },
+  ],
+};
+---
+
+<Layout
+  title="The Monthly Roundup: Mortgage Blog Email by Joanna Perry, California Mortgage Broker | The Loan Lady Club"
+  description="Get every new mortgage story from Joanna Perry, California Mortgage Broker (NMLS 243348), in one free email on the first Tuesday of each month. No daily emails. No credit pull."
+  canonical="https://loanladyclub.com/subscribe"
+  ogImage="/images/blog/joanna-perry-my-blog-neon-share.jpg"
+>
+  <Fragment slot="head">
+    <script type="application/ld+json" set:html={JSON.stringify(pageSchema)} />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;800&family=Crimson+Text:ital@1&display=swap" rel="stylesheet" />
+  </Fragment>
+
+  <BlogHero
+    title="The Monthly Roundup"
+    hook="Real stories. Plain answers. Once a month."
+    image="/images/blog/joanna-perry-my-blog-neon.jpg"
+    imageAlt="Joanna Perry, California mortgage broker, smiling under a pink and blue neon sign that reads My Blog"
+    showLabel={false}
+    eyebrow="Free monthly email"
+  />
+
+  <section class="bg-white">
+    <div class="max-w-3xl mx-auto px-6 pt-12 pb-2 text-center">
+      <p class="text-lg text-charcoal/85 leading-relaxed">
+        The Monthly Roundup is a free email from me, Joanna Perry, California Mortgage Broker (NMLS 243348) at The Loan Lady Club.
+        On the first Tuesday of each month, I send every blog post I published the month before.
+        Each one is a real client story about buying, refinancing or investing in a California home, written so you can see how the decisions actually get made.
+      </p>
+      <p class="mt-4 text-charcoal/70 leading-relaxed">
+        One email a month. No daily notifications. No credit pull. Unsubscribe anytime.
+      </p>
+    </div>
+  </section>
+
+  <BlogSubscribe tone="white" showIntro={false} />
+
+  {latest.length > 0 && (
+    <section class="bg-warm-cream border-y border-warm-taupe">
+      <div class="max-w-3xl mx-auto px-6 py-14">
+        <h2 class="roundup-h2 text-center">Recent stories from the blog</h2>
+        <p class="roundup-italic text-center mt-2">A taste of what lands in your inbox.</p>
+        <ul class="mt-8 divide-y divide-warm-taupe border-y border-warm-taupe">
+          {latest.map((post) => (
+            <li class="py-6">
+              <a href={`/blog/${post.id}`} class="group block">
+                <p class="text-xs tracking-widest uppercase text-warm-gold font-semibold">{post.data.category}</p>
+                <h3 class="mt-2 text-xl font-medium text-charcoal group-hover:text-warm-gold transition">{post.data.title}</h3>
+                <p class="mt-2 text-charcoal/80 leading-relaxed">{post.data.excerpt}</p>
+                <p class="mt-2 text-sm text-charcoal/60">{fmt(post.data.pubDate)}</p>
+              </a>
+            </li>
+          ))}
+        </ul>
+        <p class="mt-6 text-center">
+          <a href="/blog" class="text-warm-gold font-medium hover:underline">See every post on the blog</a>
+        </p>
+      </div>
+    </section>
+  )}
+
+  <section class="bg-white">
+    <div class="max-w-3xl mx-auto px-6 py-14">
+      <h2 class="roundup-h2 mb-6">Frequently asked questions</h2>
+      <div class="divide-y divide-warm-taupe border-y border-warm-taupe">
+        {faqs.map((f) => (
+          <details class="group py-5">
+            <summary class="cursor-pointer list-none flex justify-between items-start gap-4 font-medium text-lg">
+              <span>{f.question}</span>
+              <span class="text-warm-gold text-2xl leading-none group-open:rotate-45 transition-transform">+</span>
+            </summary>
+            <p class="mt-3 text-charcoal/80 leading-relaxed">{f.answer}</p>
+          </details>
+        ))}
+      </div>
+      <p class="mt-8 text-charcoal/80 leading-relaxed">
+        Want to talk about your own situation instead? The first step is a
+        <a href={BOOKING_URL} target="_blank" rel="noopener" class="text-warm-gold font-medium hover:underline">30-minute phone consultation</a>.
+        You can also read more <a href="/joanna-perry" class="text-warm-gold font-medium hover:underline">about Joanna</a>
+        or how <a href="/buyers-edge" class="text-warm-gold font-medium hover:underline">the Buyer's Edge process</a> works.
+      </p>
+    </div>
+  </section>
+
+  <section class="max-w-3xl mx-auto px-6 pb-12 text-sm text-charcoal/70 leading-relaxed">
+    <p>
+      Joanna Perry, NMLS 243348<br />
+      The Loan Lady Club, a trade name of Xpert Home Lending, Inc., NMLS 2179191<br />
+      Branch NMLS 2863372<br />
+      California Licensed Mortgage Broker
+    </p>
+  </section>
+</Layout>
+
+<style>
+  .roundup-h2 {
+    font-family: 'Montserrat', 'Inter', sans-serif;
+    font-weight: 800;
+    font-size: 1.6rem;
+    line-height: 1.15;
+    text-transform: uppercase;
+    color: #2C2C2C;
+  }
+  .roundup-italic {
+    font-family: 'Crimson Text', Georgia, serif;
+    font-style: italic;
+    font-size: 1.3rem;
+    color: #2C2C2C;
+  }
+  @media (max-width: 540px) {
+    .roundup-h2 { font-size: 1.35rem; }
+  }
+</style>
