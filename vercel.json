@@ -4,6 +4,11 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/mo",
+      "destination": "/",
+      "permanent": true
+    },
+    {
       "source": "/home/home-loan-options",
       "destination": "/loan-products",
       "permanent": true
