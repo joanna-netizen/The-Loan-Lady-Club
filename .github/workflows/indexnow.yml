@@ -1,0 +1,71 @@
+# Tells Bing (and other IndexNow search engines) about new or updated blog posts
+# as soon as they are live, so ChatGPT search and Copilot can find them sooner.
+# Key file: public/f0ea9fdc00e94b7fe91f06e6d481b242.txt (proves loanladyclub.com owns this key). Free, no account.
+name: IndexNow
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'src/content/blog/**'
+  workflow_dispatch:
+    inputs:
+      all_pages:
+        description: 'Submit every page in the sitemap (use rarely)'
+        type: boolean
+        default: false
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    env:
+      SITE: https://loanladyclub.com
+      KEY: f0ea9fdc00e94b7fe91f06e6d481b242
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Collect URLs
+        id: urls
+        run: |
+          set -e
+          if [ "${{ inputs.all_pages }}" = "true" ]; then
+            curl -s "$SITE/sitemap-0.xml" | grep -o '<loc>[^<]*</loc>' | sed 's/<[^>]*>//g' > urls.txt
+          else
+            git diff --name-only --diff-filter=AM HEAD~1 HEAD -- 'src/content/blog/*.md' 'src/content/blog/*.mdx' \
+              | sed -E 's#src/content/blog/(.*)\.mdx?#'"$SITE"'/blog/\1#' > urls.txt || true
+            if [ -s urls.txt ]; then printf '%s\n' "$SITE/blog" "$SITE/subscribe" >> urls.txt; fi
+          fi
+          echo "Submitting:"; cat urls.txt || true
+          echo "count=$(grep -c . urls.txt || true)" >> "$GITHUB_OUTPUT"
+
+      - name: Wait for the new pages to be live
+        if: steps.urls.outputs.count != '0'
+        run: |
+          for url in $(cat urls.txt); do
+            for i in $(seq 1 40); do
+              code=$(curl -s -o /dev/null -w '%{http_code}' "$url")
+              [ "$code" = "200" ] && break
+              sleep 15
+            done
+            echo "$url -> $code"
+          done
+
+      - name: Notify IndexNow
+        if: steps.urls.outputs.count != '0'
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request
+          urls = [u.strip() for u in open('urls.txt') if u.strip()]
+          body = json.dumps({
+              "host": "loanladyclub.com",
+              "key": os.environ["KEY"],
+              "keyLocation": f"{os.environ['SITE']}/{os.environ['KEY']}.txt",
+              "urlList": urls,
+          }).encode()
+          req = urllib.request.Request("https://api.indexnow.org/indexnow", data=body,
+                                       headers={"Content-Type": "application/json; charset=utf-8"})
+          with urllib.request.urlopen(req) as r:
+              print("IndexNow response:", r.status)
+          PY
