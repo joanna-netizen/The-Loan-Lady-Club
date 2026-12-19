@@ -142,6 +142,8 @@ The court approved the buyout. We closed escrow quickly after that. Her father r
 
 Getting to that closing took more than the loan itself. The referee's invoice had to be paid through closing. The attorney fees had been recorded as a lien against the title, which meant they had to be paid off before the title could transfer. I managed each of those invoices and payoffs with escrow so every one was accounted for on the closing statement and nothing was left hanging after closing.
 
+The whole time, Becky kept asking me how all of this was going to work. It worked because I managed her settlement statement line by line from start to finish. (The settlement statement is the document that lists every dollar coming in and going out at closing.) I kept the lender's conditions, escrow's requirements, and the court's requirements lined up with each other at every step, so none of them could pull the others off track.
+
 After we closed, she left me a Google review. This is part of it, in her words: "She is intelligent, genuine, understanding, and goes above and beyond when dealing with a partition action ... and gave me so much confidence and so much peace knowing I had her on my corner."
 
 ## What this taught me again
