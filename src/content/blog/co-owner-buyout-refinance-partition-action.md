@@ -130,6 +130,7 @@ When a court deadline is involved, the order of operations matters. This is the 
 3. Build the co-owner buyout estimate. The figures need to cover the existing mortgage payoff, the departing owner's share, and the costs of the new loan.
 4. Issue a pre-approval and a Loan Estimate. A Loan Estimate is the standard disclosure that shows the loan terms and costs in full detail.
 5. Let the referee present it to the court. The court decides. My job is to make sure it has a real, documented option to consider.
+6. Clear every lien and invoice through escrow. A lien is a legal claim against the property for money owed, and each one has to be paid off at closing so the title transfers clean. In a partition case, that can include the referee's invoice and attorney fees.
 
 If you are in a co-ownership situation like this, you can start with a [30-minute phone consultation](https://link.theradcrm.com/widget/bookings/phone-meeting-joanna). We walk through your paperwork together, with no credit pull.
 
@@ -138,6 +139,8 @@ If you are in a co-ownership situation like this, you can start with a [30-minut
 I drafted Becky's co-owner buyout estimate and sent the referee a pre-approval and a Loan Estimate to take to the court, so the court could reconsider the order to list the home.
 
 The court approved the buyout. We closed escrow quickly after that. Her father received his proceeds and came off title, and Becky kept her home.
+
+Getting to that closing took more than the loan itself. The referee's invoice had to be paid through closing. The attorney fees had been recorded as a lien against the title, which meant they had to be paid off before the title could transfer. I managed each of those invoices and payoffs with escrow so every one was accounted for on the closing statement and nothing was left hanging after closing.
 
 After we closed, she left me a Google review. This is part of it, in her words: "She is intelligent, genuine, understanding, and goes above and beyond when dealing with a partition action ... and gave me so much confidence and so much peace knowing I had her on my corner."
 
