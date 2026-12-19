@@ -13,8 +13,8 @@ keywords:
   - "limited cash-out refinance co-owner buyout"
   - "non-occupant co-borrower"
 hook: "The judge said sell in 15 days."
-heroKicker: "A co-owner buyout"
-heroTitle: "Stopped the sale"
+heroKicker: "A family fight. A court order."
+heroTitle: "Home saved"
 image: "/images/blog/co-owner-buyout-refinance-joanna-perry.jpg"
 imageAlt: "Joanna Perry, California mortgage broker, standing in front of a house being pulled apart by two co-owners"
 draft: false
