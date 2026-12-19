@@ -28,12 +28,12 @@ faqs:
   - question: "Is buying out a co-owner a cash-out refinance?"
     answer: "It depends on the guidelines. Fannie Mae treats a co-owner buyout as a limited cash-out refinance when the owners have jointly owned the home for at least 12 months and all parties sign a written agreement. Freddie Mac treats it as a special purpose cash-out refinance with cash-out limits. The owner keeping the home cannot take any of the cash out."
   - question: "Can a parent help me qualify to buy out a co-owner?"
-    answer: "Yes, in many cases. Fannie Mae allows a non-occupant co-borrower, someone who signs the loan but does not live in the home, and their income and debts are counted in the combined DTI (debt to income ratio). In this story, Becky's mom joined the loan as a co-borrower to help the numbers work."
+    answer: "Yes, in many cases. Fannie Mae allows a non-occupant co-borrower, someone who signs the loan but does not live in the home, and their income and debts are counted in the combined DTI (debt to income ratio). In this story, Becky's mom joined the loan as a co-borrower because part of the household income could not be verified, not because the payment was unaffordable."
   - question: "How fast does a co-owner buyout need to happen when there is a court deadline?"
     answer: "The court sets the timeline, so the loan work follows the court's schedule. The most useful first step is getting the court paperwork and the referee's contact to a mortgage broker, so a pre-approval and Loan Estimate can be prepared for the referee to review. A free 30-minute phone consultation is a good way to find out where you stand."
 ---
 
-A co-owner buyout refinance is how my client kept her home after a California court ordered it sold. The new loan paid her father his share of the equity, took him off title, and left her with a payment she could manage. Instead of a listing, the court received a pre-approval and a Loan Estimate to review, and it agreed to the buyout.
+A co-owner buyout refinance is how my client kept her home after a California court ordered it sold. The new loan paid her father his share of the equity, took him off title, and kept her in the home she was already paying for. Instead of a listing, the court received a pre-approval and a Loan Estimate to review, and it agreed to the buyout.
 
 I'm Joanna Perry, a California Mortgage Broker (NMLS 243348) with The Loan Lady Club. I have spent more than 15 years in this industry, and this is one of the files I think about most. Not because the loan was complicated, but because she almost lost her home without anyone telling her there was another option.
 
@@ -90,7 +90,7 @@ One note: Freddie Mac handles this differently. Freddie treats a co-owner buyout
 
 ## Why does limited cash-out vs. cash-out matter?
 
-A cash-out refinance carries higher pricing and stricter guidelines than a rate and term refinance. For someone already stretching to keep a home, that difference can decide whether the payment works.
+A cash-out refinance carries higher pricing and stricter guidelines than a rate and term refinance. Whoever keeps the home lives with that pricing for the life of the loan.
 
 | | Limited cash-out (Fannie Mae co-owner buyout) | Cash-out refinance |
 | --- | --- | --- |
@@ -111,13 +111,15 @@ This is the comparison I walked Becky through.
 | What the court reviews | A listing and a sale handled by the referee | A pre-approval, a Loan Estimate, and the written buyout terms |
 | Qualification | None. The home is sold | The remaining owner must qualify for the new loan |
 
-## How did her mom help the numbers work?
+## How did her mom help the loan qualify?
 
-The loan had to work on paper, not just in theory. Becky's income alone did not bring her DTI where it needed to be. DTI stands for debt to income ratio: the percentage of monthly income that goes toward debts, including the new house payment.
+Becky could comfortably afford her mortgage payment. She had been making it on her own, on time, for years. The challenge was on paper. Part of her household income came from her spouse, and that income could not be verified the way the loan guidelines require, so it could not be counted on the loan.
+
+That matters because of DTI, which stands for debt to income ratio: the percentage of monthly income that goes toward debts, including the new house payment. A lender can only use income it can document. Without her spouse's income on the file, Becky's DTI did not reflect what her household actually earns.
 
 So Becky's mom joined the loan as a co-borrower. Fannie Mae allows a non-occupant co-borrower, someone who signs the loan but does not live in the home. Their income and debts are added to the file, and the DTI is calculated on everyone together.
 
-That is what let Becky keep a payment she could still afford.
+Her mom was not on the loan because the payment was a stretch. She was on the loan so the file could show what the household already knew: Becky could afford her home.
 
 ## The Court Ready Buyout method
 
