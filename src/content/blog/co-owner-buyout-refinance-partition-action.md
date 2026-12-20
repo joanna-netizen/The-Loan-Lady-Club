@@ -33,7 +33,7 @@ faqs:
     answer: "The court sets the timeline, so the loan work follows the court's schedule. The most useful first step is getting the court paperwork and the referee's contact to a mortgage broker, so a pre-approval and Loan Estimate can be prepared for the referee to review. A free 30-minute phone consultation is a good way to find out where you stand."
 ---
 
-A co-owner buyout refinance is how my client kept her home after a California court ordered it sold. The new loan paid her father his share of the equity, took him off title, and kept her in the home she was already paying for. Instead of a listing, the court received a pre-approval and a Loan Estimate to review, and it agreed to the buyout.
+A co-owner buyout refinance is how my client kept her home after a California court ordered it sold. She was being forced by a court to sell her home! Without the buyout, she had nowhere affordable to go, and the fight had already split her family. The new loan paid her father his share of the equity, took him off title, and kept her in the home she was already paying for. Instead of a listing, the court received a pre-approval and a Loan Estimate to review, and it agreed to the buyout.
 
 I'm Joanna Perry, a California Mortgage Broker (NMLS 243348) with The Loan Lady Club. I have spent more than 15 years in this industry, and this is one of the files I think about most. Not because the loan was complicated, but because she almost lost her home without anyone telling her there was another option.
 
