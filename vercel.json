@@ -19,6 +19,11 @@
       "permanent": true
     },
     {
+      "source": "/contact-us",
+      "destination": "/contact",
+      "permanent": true
+    },
+    {
       "source": "/home/blog-posts",
       "destination": "/blog",
       "permanent": true
