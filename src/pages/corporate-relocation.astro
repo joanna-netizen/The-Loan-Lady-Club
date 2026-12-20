@@ -62,20 +62,26 @@ import Layout from '../layouts/Layout.astro';
 
 <!-- 2. MEET JOANNA -->
 <style>
-.meet{background:var(--cream)}
-.meet-grid{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:clamp(32px,6vw,72px);align-items:center}
-.meet img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:50% 50% 12px 12px;border:6px solid var(--white);box-shadow:0 18px 40px rgba(44,44,44,.12)}
-.meet blockquote{margin:0 0 22px;font:italic 400 clamp(22px,2.6vw,27px)/1.4 "Cormorant Garamond",Georgia,serif}
-.meet .sig{font:500 16px/1.4 Inter,sans-serif;margin:0}
-.meet .sig span{display:block;color:var(--soft);font-weight:400;font-size:14px}
-@media(max-width:760px){.meet-grid{grid-template-columns:1fr}.meet img{max-width:260px;margin:0 auto;display:block}}
+.meet{position:relative;background:#1f1f1f;color:var(--cream);padding:0;overflow:hidden}
+.meet img{position:absolute;top:0;right:0;bottom:0;width:60%;height:100%;object-fit:cover;object-position:50% 25%;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 30%);mask-image:linear-gradient(90deg,transparent 0,#000 30%)}
+
+.meet .wrap{position:relative;z-index:1;min-height:clamp(440px,48vw,600px);display:flex;flex-direction:column;justify-content:center;padding-top:56px;padding-bottom:56px}
+.meet-copy{max-width:520px}
+.meet h2{color:var(--white);margin-bottom:20px}
+.meet blockquote{margin:0 0 22px;font:italic 400 clamp(20px,2.2vw,24px)/1.45 "Cormorant Garamond",Georgia,serif;color:var(--cream)}
+.meet .sig{font:500 16px/1.4 Inter,sans-serif;margin:0;color:var(--white)}
+.meet .sig span{display:block;color:rgba(245,240,232,.7);font-weight:400;font-size:14px}
+@media(max-width:960px){
+ .meet img{position:static;display:block;width:100%;height:auto;aspect-ratio:4/3;object-position:66% 20%;-webkit-mask-image:none;mask-image:none}
+ .meet .wrap{min-height:0;padding-top:32px;padding-bottom:56px}
+}
 </style>
 <section class="meet" id="meet">
-  <div class="wrap meet-grid">
-    <img src="/images/corporate-relocation/joanna-perry-headshot.jpg" alt="Headshot of Joanna Perry">
-    <div>
+  <img src="/images/corporate-relocation/joanna-perry-headshot-wide.jpg" alt="Joanna Perry, smiling, in a Loan Lady Club cap and quarter-zip" loading="lazy">
+  <div class="wrap">
+    <div class="meet-copy">
       <p class="kicker">Meet your mortgage broker</p>
-      <h2 style="margin-bottom:22px">One person, start to finish</h2>
+      <h2>One person, start to finish</h2>
       <blockquote>"I originate, process, and close my own loans. So the person who builds your numbers on day one is the same person who walks you to the closing table. You get one dedicated senior mortgage broker from your first phone call to closing day, with zero call-center handoffs. Your numbers are built from your real file from the very beginning, so you are not chasing surprises at the end."</blockquote>
       <p class="sig">Joanna Perry<span>CEO and Senior Mortgage Broker, The Loan Lady Club. People over profits.</span></p>
     </div>
