@@ -1,7 +1,7 @@
 ---
 import Layout from '../layouts/Layout.astro';
-// Corporate relocation preferred-lender landing page (Dec 2026).
-// Stock photos: Pexels (free license): Tower Bridge by Stephen Leonardi, family moving by MART PRODUCTION, Sacramento-area home by Stephen Leonardi.
+// Corporate relocation preferred-lender landing page (v2, Dec 2026).
+// Stock photos: Pexels (free license): Tower Bridge and Sacramento-area home by Stephen Leonardi.
 ---
 
 <Layout
@@ -11,148 +11,96 @@ import Layout from '../layouts/Layout.astro';
 >
 <div class="relo">
 
-<!-- CALIFORNIA BAND -->
-<style>
-.ca-band{position:relative;min-height:clamp(440px,62vh,680px);display:flex;align-items:flex-end;padding:0;overflow:hidden;background:var(--ink)}
-.ca-band img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
-.ca-band::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(44,44,44,0) 35%,rgba(44,44,44,.78) 100%)}
-.ca-band .wrap{position:relative;z-index:1;padding-bottom:clamp(28px,5vw,52px);width:100%}
-.ca-band p{color:var(--white);font:italic 400 clamp(24px,3.4vw,38px)/1.25 "Cormorant Garamond",Georgia,serif;max-width:720px;margin:0}
-.ca-band small{display:block;margin-top:10px;font:400 13px/1.4 Inter,sans-serif;color:rgba(245,240,232,.75)}
-</style>
-<div class="ca-band">
-  <img src="/images/corporate-relocation/sacramento-tower-bridge-sunset.jpg" alt="Sacramento's Tower Bridge over the Sacramento River at sunset" fetchpriority="high">
-  <div class="wrap"><p>Relocating to the Sacramento region or anywhere in California? Know your numbers before you land.</p><small>Tower Bridge, Sacramento</small></div>
-</div>
-
 <!-- 1. HERO -->
 <style>
-.hero{background:var(--cream);color:var(--ink);padding:0}
-.hero-img{display:block;width:100%;height:auto;max-width:1600px;margin:0 auto}
-.hero-copy{max-width:1180px;margin:0 auto;padding:44px 22px 72px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:28px 56px;align-items:end}
-.hero-logo{display:none}
-.hero h1{color:var(--ink);font-weight:700;font-size:clamp(32px,4.4vw,48px);line-height:1.08;margin-bottom:16px}
-.hero h1 span{display:block;font-weight:500;font-size:.6em;line-height:1.25;margin-top:12px;color:var(--ink)}
-.hero .sub{font-size:18px;color:var(--soft);margin:0}
-.hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:14px}
-.hero-ctas .btn-line{color:var(--ink);min-height:48px;font-size:15px}
-.hero-note{font-size:14px;color:var(--soft);margin:0}
-@media(max-width:860px){.hero-copy{grid-template-columns:1fr;padding:32px 22px 60px}}
-@media(max-width:520px){.hero-ctas .btn{width:100%}}
+.hero{position:relative;min-height:clamp(560px,86vh,820px);display:flex;align-items:flex-end;padding:0;background:#1f1f1f;overflow:hidden}
+.hero > img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,20,20,.35) 0,rgba(20,20,20,.62) 40%,rgba(20,20,20,.92) 100%)}
+.hero .wrap{position:relative;z-index:1;width:100%;padding-top:120px;padding-bottom:clamp(40px,6vw,72px)}
+.hero .kicker{color:#E2B44A}
+.hero h1{color:var(--white);font-weight:700;font-size:clamp(36px,5.6vw,62px);line-height:1.05;margin-bottom:14px;max-width:820px}
+.hero .tag{font:500 clamp(20px,2.6vw,28px)/1.25 "Playfair Display",Georgia,serif;color:var(--cream);margin:0 0 16px}
+.hero .sub{font-size:18px;color:rgba(245,240,232,.9);max-width:640px;margin-bottom:28px}
+.hero .note{font-size:14px;color:rgba(245,240,232,.75);margin:14px 0 26px}
+.paths{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:760px}
+.paths li{border:1px solid rgba(245,240,232,.3);border-radius:14px;padding:14px 18px;background:rgba(20,20,20,.35);font-size:15px;color:rgba(245,240,232,.8)}
+.paths a{color:var(--white);text-decoration:none}
+.paths a:hover{text-decoration:underline}
+.paths .jump{display:block;font-weight:600;font-size:16px;margin-bottom:2px}
+@media(max-width:640px){.paths{grid-template-columns:1fr}.hero .btn{width:100%}}
 </style>
 <section class="hero">
-  <div class="hero-copy">
-    <div>
-      <p class="kicker">For California employers and relocating talent</p>
-      <h1>Corporate Relocation Homebuying Benefit<span>Zero cost to your company. Built for relocating talent.</span></h1>
-      <p class="sub">Where lending meets education: real numbers, plain English, and zero call-center handoffs for employees relocating to California.</p>
-    </div>
-    <div>
-      <div class="hero-ctas">
-        <a class="btn btn-gold" href="https://link.theradcrm.com/widget/bookings/phone-meeting-joanna" target="_blank" rel="noopener">Book a Free Relocation Strategy Call</a>
-      </div>
-      <div class="hero-ctas">
-        <a class="btn btn-line" href="https://drive.google.com/file/d/1GdCDghpksP03EkBq0j1CrZVxYJKjMrSs/view?usp=drivesdk" target="_blank" rel="noopener">6-Page Homebuyer Guide (PDF)</a>
-        <a class="btn btn-line" href="https://drive.google.com/file/d/1Bo8cQLhn3sfQZtpPji7gqdf-ff5nIefL/view?usp=drivesdk" target="_blank" rel="noopener">1-Page HR Benefit Sheet (PDF)</a>
-      </div>
-      <p class="hero-note">The first step is a free 30-minute phone consultation. No credit pull. No obligation.</p>
-    </div>
+  <img src="/images/corporate-relocation/sacramento-tower-bridge-sunset.jpg" alt="Sacramento's Tower Bridge over the Sacramento River at sunset" fetchpriority="high">
+  <div class="wrap">
+    <p class="kicker">For California employers and relocating talent</p>
+    <h1>Corporate Relocation Homebuying Benefit</h1>
+    <p class="tag">Zero cost to your company. Built for relocating talent.</p>
+    <p class="sub">Where lending meets education: real numbers, plain English, and zero call-center handoffs for employees relocating to the Sacramento region or anywhere in California.</p>
+    <a class="btn btn-gold" href="https://link.theradcrm.com/widget/bookings/phone-meeting-joanna" target="_blank" rel="noopener">Book a Free Relocation Strategy Call</a>
+    <p class="note">The first step is a free 30-minute phone consultation. No credit pull. No obligation.</p>
+    <ul class="paths">
+      <li><a class="jump" href="#for-hr-and-talent-teams">For HR and Recruitment Teams</a><a href="https://drive.google.com/file/d/1Bo8cQLhn3sfQZtpPji7gqdf-ff5nIefL/view?usp=drivesdk" target="_blank" rel="noopener">1-Page HR Benefit Sheet (PDF)</a></li>
+      <li><a class="jump" href="#for-relocating-employees">For Relocating Employees</a><a href="https://drive.google.com/file/d/1GdCDghpksP03EkBq0j1CrZVxYJKjMrSs/view?usp=drivesdk" target="_blank" rel="noopener">6-Page Homebuyer Guide (PDF)</a></li>
+    </ul>
   </div>
 </section>
 
-<!-- 2. MEET JOANNA -->
+<!-- ACT 1: HR AND TALENT TEAMS -->
 <style>
-.meet{position:relative;background:#1f1f1f;color:var(--cream);padding:0;overflow:hidden}
-.meet img{position:absolute;top:0;right:0;bottom:0;width:60%;height:100%;object-fit:cover;object-position:50% 25%;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 30%);mask-image:linear-gradient(90deg,transparent 0,#000 30%)}
-
-.meet .wrap{position:relative;z-index:1;min-height:clamp(440px,48vw,600px);display:flex;flex-direction:column;justify-content:center;padding-top:56px;padding-bottom:56px}
-.meet-copy{max-width:520px}
-.meet h2{color:var(--white);margin-bottom:20px}
-.meet blockquote{margin:0 0 22px;font:italic 400 clamp(20px,2.2vw,24px)/1.45 "Cormorant Garamond",Georgia,serif;color:var(--cream)}
-.meet .sig{font:500 16px/1.4 Inter,sans-serif;margin:0;color:var(--white)}
-.meet .sig span{display:block;color:rgba(245,240,232,.7);font-weight:400;font-size:14px}
-@media(max-width:960px){
- .meet img{position:static;display:block;width:100%;height:auto;aspect-ratio:4/3;object-position:43% 20%;-webkit-mask-image:none;mask-image:none}
- .meet .wrap{min-height:0;padding-top:32px;padding-bottom:56px}
-}
+.hr{background:var(--cream)}
+.hr-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:40px}
+@media(max-width:860px){.hr-cards{grid-template-columns:1fr}}
 </style>
-<section class="meet" id="meet">
-  <img src="/images/corporate-relocation/joanna-perry-headshot-wide.jpg" alt="Joanna Perry, smiling, in a Loan Lady Club cap and quarter-zip" loading="lazy">
+<section class="hr" id="for-hr-and-talent-teams">
   <div class="wrap">
-    <div class="meet-copy">
-      <p class="kicker">Meet your mortgage broker</p>
-      <h2>One person, start to finish</h2>
-      <blockquote>"I originate, process, and close my own loans. So the person who builds your numbers on day one is the same person who walks you to the closing table. You get one dedicated senior mortgage broker from your first phone call to closing day, with zero call-center handoffs. Your numbers are built from your real file from the very beginning, so you are not chasing surprises at the end."</blockquote>
-      <p class="sig">Joanna Perry<span>CEO and Senior Mortgage Broker, The Loan Lady Club. People over profits.</span></p>
+    <p class="kicker">For HR and Talent Teams</p>
+    <h2 style="margin-bottom:16px">Clear numbers for your people. Zero lift for your team.</h2>
+    <p class="lede">Relocation is stressful enough. This benefit gives your incoming hires an educator in their corner, and gives your HR team a resource they can share in one click.</p>
+    <div class="hr-cards">
+      <div class="card"><h4>Zero cost to your company</h4><p>No fees, no contracts, and zero administrative lift. Share this page or the one-page benefit sheet with relocating hires and you are done.</p></div>
+      <div class="card"><h4>100% voluntary and built around RESPA Section 8</h4><p>No exclusivity and no referral fees. Nothing of value is exchanged with your company, and employees are always free to choose any lender or agent.</p></div>
+      <div class="card"><h4>Plug-and-play resources</h4><p>Ready-to-share PDF guides, plus optional live or virtual homebuying workshops for relocating cohorts.</p></div>
     </div>
+    <div class="cta-row"><a class="btn btn-gold" href="https://drive.google.com/file/d/1Bo8cQLhn3sfQZtpPji7gqdf-ff5nIefL/view?usp=drivesdk" target="_blank" rel="noopener">Download the 1-Page HR Benefit Sheet (PDF)</a></div>
   </div>
 </section>
 
-<!-- RELOCATION GRAPHIC -->
+<!-- DIVIDER BANNER -->
 <style>
-.gfx{background:var(--cream);padding:0 0 clamp(48px,7vw,80px)}
-.gfx img{display:block;width:100%;height:auto;max-width:1180px;margin:0 auto;border-radius:0}
+.divider{background:var(--ink);color:var(--cream);text-align:center;padding:22px;font:italic 400 clamp(19px,2.2vw,23px)/1.4 "Cormorant Garamond",Georgia,serif}
 </style>
-<div class="gfx">
-  <img loading="lazy" class="gfx-img" src="/images/corporate-relocation/joanna-perry-relocation-hero.jpg" width="2576" height="1438" alt="Moving to California for a new job? Let's make homebuying less stressful. Learn about Corporate Relocation Benefits for CA Buyers. Joanna Perry beside moving boxes in a sunny California living room.">
-</div>
+<div class="divider">Everything below is built for relocating employees. Share this page directly with your incoming hires.</div>
 
-<!-- 3. TWO-TRACK VALUE -->
+<!-- ACT 2: RELOCATING EMPLOYEES -->
 <style>
-.tracks-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:clamp(28px,5vw,56px);align-items:center;margin-bottom:48px}
-.tracks-head img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:18px}
-@media(max-width:820px){.tracks-head{grid-template-columns:1fr}}
-.tracks{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:24px}
-.track{border:1px solid var(--taupe);border-radius:18px;padding:clamp(26px,4vw,40px);background:var(--white)}
-.track.hr{background:var(--ink);color:var(--cream);border-color:var(--ink)}
-.track.hr h3,.track.hr .t-title{color:var(--white)}
-.t-label{font:600 14px/1.3 Inter,sans-serif;color:var(--gold);margin:0 0 6px}
-.track > h3{margin-bottom:26px;font-size:clamp(24px,3vw,30px);font-weight:600}
-.item{padding:20px 0;border-top:1px solid var(--taupe)}
-.track.hr .item{border-top-color:rgba(245,240,232,.18)}
-.item:last-child{padding-bottom:0}
-.t-title{font:600 18px/1.35 "Playfair Display",Georgia,serif;margin:0 0 6px}
-.item p{margin:0;font-size:16px;color:var(--soft)}
-.track.hr .item p{color:rgba(245,240,232,.8)}
-.callout{margin-top:12px;background:var(--cream);border-radius:10px;padding:12px 14px;font-size:15px;color:var(--ink)}
-@media(max-width:900px){.tracks{grid-template-columns:1fr}}
+.emp-head{padding-bottom:0}
+.bio{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(32px,6vw,72px);align-items:center;margin-top:44px}
+.bio img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:40% 20%;display:block;background:#000}
+.bio blockquote{margin:0 0 22px;font:italic 400 clamp(21px,2.4vw,25px)/1.45 "Cormorant Garamond",Georgia,serif}
+.bio .sig{font:500 16px/1.4 Inter,sans-serif;margin:0}
+.bio .sig span{display:block;color:var(--soft);font-weight:400;font-size:14px}
+@media(max-width:820px){.bio{grid-template-columns:1fr}.bio img{aspect-ratio:1/1;object-position:40% 15%}}
 </style>
-<section id="value">
+<section class="emp-head" id="for-relocating-employees">
   <div class="wrap">
-    <div class="tracks-head">
+    <p class="kicker">For Relocating Employees</p>
+    <h2>Relocating to California? Know your numbers before you land.</h2>
+    <div class="bio">
+      <img src="/images/corporate-relocation/joanna-perry-studio-portrait.jpg" alt="Joanna Perry, CEO and Senior Mortgage Broker, editorial studio portrait" loading="lazy">
       <div>
-      <p class="kicker">How the benefit works</p>
-      <h2 style="margin-bottom:16px">Clear numbers for your people. Zero lift for your team.</h2>
-      <p class="lede">Relocation is stressful enough. This benefit gives your incoming hires an educator in their corner, and gives your HR team a resource they can share in one click.</p>
-      </div>
-      <img src="/images/corporate-relocation/couple-unpacking-california-home.jpg" alt="A smiling couple and their dog unpacking moving boxes in a bright home with a surfboard by the window" loading="lazy">
-    </div>
-    <div class="tracks">
-      <div class="track">
-        <p class="t-label">For relocating employees</p>
-        <h3>Move with a plan, not a guess</h3>
-        <div class="item"><p class="t-title">Full pre-underwriting up front</p><p>Your application and documents are fully reviewed and your loan options are structured before you start house-hunting. On a tight move timeline, that means your offer is backed by a file that has already been worked, not a quick estimate.</p></div>
-        <div class="item"><p class="t-title">Wholesale access to 130+ lenders</p><p>A bank can only show you what is on its own shelf. Think of shopping for Nike shoes at a department store: you see a handful of styles. As a broker, I shop the whole factory, across 130+ wholesale lending partners.</p></div>
-        <div class="item"><p class="t-title">The Buyer's Edge education session</p><p>Payment-first planning, a line-by-line itemized fee worksheet for every loan program you are eligible for, and guidance on how your offer letter, relocation package, and remote or hybrid work setup fit into your file.</p><p class="callout">Good to know: reserve funds are not required to buy a primary residence on standard single-family purchase programs. We confirm what applies to your specific file during Buyer's Edge.</p></div>
-        <div class="item"><p class="t-title">Honest guidance, even when the answer is "not yet"</p><p>Straight math on renting first versus buying now. And I never just decline an application. If the numbers are not there yet, you leave with a custom step-by-step roadmap, like adding a co-borrower, seasoning a new job, or waiting on your signed offer letter.</p></div>
-      </div>
-      <div class="track hr">
-        <p class="t-label">For HR and talent teams</p>
-        <h3>A benefit that runs itself</h3>
-        <div class="item"><p class="t-title">Zero cost to your company</p><p>No fees, no contracts, and zero administrative lift. Share this page or the one-page benefit sheet with relocating hires and you are done.</p></div>
-        <div class="item"><p class="t-title">100% voluntary and built around RESPA Section 8</p><p>No exclusivity and no referral fees. Nothing of value is exchanged with your company, and employees are always free to choose any lender or agent.</p></div>
-        <div class="item"><p class="t-title">Plug-and-play resources</p><p>Ready-to-share PDF guides, plus optional live or virtual homebuying workshops for relocating cohorts.</p></div>
-        <div class="item"><a class="btn btn-gold" style="width:100%;margin-top:6px" href="https://drive.google.com/file/d/1Bo8cQLhn3sfQZtpPji7gqdf-ff5nIefL/view?usp=drivesdk" target="_blank" rel="noopener">Get the 1-Page HR Benefit Sheet</a></div>
+        <p class="kicker">Meet your mortgage broker</p>
+        <h3 style="font-size:clamp(26px,3.2vw,32px);font-weight:600;margin-bottom:20px">One person, start to finish</h3>
+        <blockquote>"I originate, process, and close my own loans. So the person who builds your numbers on day one is the same person who walks you to the closing table. You get one dedicated senior mortgage broker from your first phone call to closing day, with zero call-center handoffs. Your numbers are built from your real file from the very beginning, so you are not chasing surprises at the end."</blockquote>
+        <p class="sig">Joanna Perry<span>CEO and Senior Mortgage Broker, The Loan Lady Club. People over profits.</span></p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- PROCESS STRIP -->
+<!-- STEPS -->
 <style>
-.steps-band{background:var(--cream);padding:clamp(56px,8vw,88px) 0}
 .steps{list-style:none;padding:0;margin:36px 0 0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;counter-reset:s}
-.steps li{background:var(--white);border:1px solid var(--taupe);border-radius:14px;padding:22px 18px;counter-increment:s;position:relative}
+.steps li{background:var(--white);border:1px solid var(--taupe);border-radius:14px;padding:22px 18px;counter-increment:s}
 .steps li::before{content:"Step " counter(s);display:block;font:600 13px/1 Inter,sans-serif;color:var(--gold);margin-bottom:10px}
 .steps b{display:block;font:600 17px/1.3 "Playfair Display",Georgia,serif;margin-bottom:6px}
 .steps span{font-size:14.5px;color:var(--soft);line-height:1.5;display:block}
@@ -160,10 +108,9 @@ import Layout from '../layouts/Layout.astro';
 @media(max-width:980px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.steps li:last-child{grid-column:1/-1}}
 @media(max-width:520px){.steps{grid-template-columns:1fr}}
 </style>
-<div class="steps-band">
+<section id="how-it-works">
   <div class="wrap">
-    <p class="kicker">What your employee can expect</p>
-    <h2>Five steps, in this order, every time</h2>
+    <h2>How it works: five steps, in this order, every time</h2>
     <ol class="steps">
       <li><b>Phone consultation</b><span>A structured 30-minute call, booked from my calendar link. No credit pull.</span></li>
       <li><b>Secure application</b><span>Application and document upload through a secure portal. Still no credit pull.</span></li>
@@ -171,19 +118,36 @@ import Layout from '../layouts/Layout.astro';
       <li><b>Buyer's Edge</b><span>A live strategy and education session where we review every option side by side.</span></li>
       <li class="credit"><b>Credit and pre-approval</b><span>Credit is pulled only after Buyer's Edge, with your explicit authorization.</span></li>
     </ol>
+    <div class="cta-row"><a class="btn btn-gold" href="https://link.theradcrm.com/widget/bookings/phone-meeting-joanna" target="_blank" rel="noopener">Book Your Free 30-Minute Consultation</a></div>
   </div>
-</div>
+</section>
 
-<!-- 4. CALHFA -->
+<!-- MOVE WITH A PLAN -->
+<style>
+.plan{background:var(--cream)}
+.plan-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:36px}
+.callout{margin-top:12px!important;background:var(--cream);border-radius:10px;padding:12px 14px;font-size:15px!important;color:var(--ink)!important}
+@media(max-width:760px){.plan-grid{grid-template-columns:1fr}}
+</style>
+<section class="plan">
+  <div class="wrap">
+    <h2>Move with a plan, not a guess</h2>
+    <div class="plan-grid">
+      <div class="card"><h4>Full pre-underwriting up front</h4><p>Your application and documents are fully reviewed and your loan options are structured before you start house-hunting. On a tight move timeline, that means your offer is backed by a file that has already been worked, not a quick estimate.</p></div>
+      <div class="card"><h4>Wholesale access to 130+ lenders</h4><p>A bank can only show you what is on its own shelf. Think of shopping for Nike shoes at a department store: you see a handful of styles. As a broker, I shop the whole factory, across 130+ wholesale lending partners.</p></div>
+      <div class="card"><h4>The Buyer's Edge education session</h4><p>Payment-first planning, a line-by-line itemized fee worksheet for every loan program you are eligible for, and guidance on how your offer letter, relocation package, and remote or hybrid work setup fit into your file.</p><p class="callout">Good to know: reserve funds are not required to buy a primary residence on standard single-family purchase programs. We confirm what applies to your specific file during Buyer's Edge.</p></div>
+      <div class="card"><h4>Honest guidance, even when the answer is "not yet"</h4><p>Straight math on renting first versus buying now. And I never just decline an application. If the numbers are not there yet, you leave with a custom step-by-step roadmap, like adding a co-borrower, seasoning a new job, or waiting on your signed offer letter.</p></div>
+    </div>
+    <div class="cta-row"><a class="btn btn-gold" href="https://drive.google.com/file/d/1GdCDghpksP03EkBq0j1CrZVxYJKjMrSs/view?usp=drivesdk" target="_blank" rel="noopener">Download the 6-Page California Homebuyer Guide (PDF)</a></div>
+  </div>
+</section>
+
+<!-- ACT 3: CALHFA -->
 <style>
 .dpa-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,56px);align-items:center;margin-bottom:40px}
-.dpa-head img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:18px}
+.dpa-head img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:18px;display:block}
 .programs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
-.prog{border:1px solid var(--taupe);border-radius:16px;padding:26px;background:var(--white)}
-.prog .amt{font:700 28px/1.1 "Playfair Display",Georgia,serif;color:var(--gold);margin:0 0 10px}
-.prog h3{margin-bottom:10px}
-.prog p{font-size:16px;color:var(--soft);margin:0}
-.prog .pair{margin-top:12px;font-size:14px;color:var(--ink)}
+.badge{display:inline-block;background:var(--cream);color:var(--gold);font:700 22px/1.1 "Playfair Display",Georgia,serif;padding:8px 14px;border-radius:10px;margin-bottom:14px}
 .dpa-note{margin-top:22px;background:var(--cream);border-radius:12px;padding:16px 18px;font-size:14.5px;color:var(--soft)}
 @media(max-width:820px){.dpa-head,.programs{grid-template-columns:1fr}}
 </style>
@@ -191,70 +155,63 @@ import Layout from '../layouts/Layout.astro';
   <div class="wrap">
     <div class="dpa-head">
       <div>
-        <p class="kicker">State-backed down payment assistance</p>
-        <h2 style="margin-bottom:16px">Renting now? CalHFA may help you buy your first California home.</h2>
-        <p class="lede" style="margin:0">I work with California Housing Finance Agency (CalHFA) programs, which can be especially helpful for relocating renters buying their first home in the state. In Buyer's Edge, these get modeled side by side with every other option so you can compare real numbers.</p>
+        <p class="kicker">Down Payment Assistance and Closing Cost Savings</p>
+        <h2 style="margin-bottom:16px">State-backed down payment assistance: CalHFA</h2>
+        <p class="lede" style="margin:0">Renting now? I work with California Housing Finance Agency (CalHFA) programs, which can be especially helpful for relocating renters buying their first home in the state. In Buyer's Edge, these get modeled side by side with every other option so you can compare real numbers.</p>
       </div>
       <img src="/images/corporate-relocation/sacramento-area-home.jpg" alt="A single-family home with palm trees in the Sacramento foothills at sunset" loading="lazy">
     </div>
     <div class="programs">
-      <div class="prog"><p class="amt">Up to 3.5%</p><h3>MyHome Assistance Program</h3><p>A deferred-payment junior loan for eligible first-time buyers, toward down payment and/or closing costs. Up to 3.5% on FHA, or up to 3% on conventional, VA, and USDA, based on the lesser of sales price or appraised value.</p></div>
-      <div class="prog"><p class="amt">2% or 3%, at 0%</p><h3>CalPLUS with Zero Interest Program (ZIP)</h3><p>A 0% interest, deferred-payment junior loan for closing costs, equal to 2% or 3% of the first mortgage.</p><p class="pair">Can be combined with MyHome.</p></div>
-      <div class="prog"><p class="amt">2.5%</p><h3>CalPLUS Access with MyAccess</h3><p>A low-interest, deferred-payment junior loan equal to 2.5% of the first mortgage, toward down payment and/or closing costs.</p><p class="pair">Paired with MyHome.</p></div>
-      <div class="prog"><p class="amt">100% LTV</p><h3>CalHFA VA and USDA</h3><p>30-year fixed-rate first mortgages at up to 100% loan-to-value for eligible buyers.</p><p class="pair">Can be combined with MyHome.</p></div>
+      <div class="card"><span class="badge">Up to 3.5%</span><h4>MyHome Assistance Program</h4><p>A deferred-payment junior loan for eligible first-time buyers, toward down payment and/or closing costs. Up to 3.5% on FHA, or up to 3% on conventional, VA, and USDA, based on the lesser of sales price or appraised value.</p></div>
+      <div class="card"><span class="badge">2% or 3%, at 0%</span><h4>CalPLUS with Zero Interest Program (ZIP)</h4><p>A 0% interest, deferred-payment junior loan for closing costs, equal to 2% or 3% of the first mortgage. Can be combined with MyHome.</p></div>
+      <div class="card"><span class="badge">2.5%</span><h4>CalPLUS Access with MyAccess</h4><p>A low-interest, deferred-payment junior loan equal to 2.5% of the first mortgage, toward down payment and/or closing costs. Paired with MyHome.</p></div>
+      <div class="card"><span class="badge">100% LTV</span><h4>CalHFA VA and USDA</h4><p>30-year fixed-rate first mortgages at up to 100% loan-to-value for eligible buyers. Can be combined with MyHome.</p></div>
     </div>
     <p class="dpa-note">Income limits, sales price limits, first-time buyer rules, homebuyer education, and program guidelines apply. Program details reflect CalHFA guidelines as of December 2026 and can change. Learn more at <a href="https://www.calhfa.ca.gov" target="_blank" rel="noopener">calhfa.ca.gov</a>.</p>
   </div>
 </section>
 
-<!-- 5. HOMES FOR HEROES -->
+<!-- HOMES FOR HEROES -->
 <style>
 .heroes{background:var(--cream)}
-.h4h-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,64px);align-items:center}
-.h4h-logo{width:170px;margin-bottom:24px}
-.pills{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 0;padding:0;list-style:none}
+.h4h-top{display:grid;grid-template-columns:auto minmax(0,1fr);gap:28px;align-items:center;margin-bottom:24px}
+.h4h-logo{width:150px}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;padding:0;list-style:none}
 .pills li{background:var(--white);border:1px solid var(--taupe);border-radius:999px;padding:8px 14px;font-size:14.5px;font-weight:500}
-.savings{display:grid;gap:16px}
-.save{background:var(--white);border-radius:16px;padding:20px;display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr);gap:18px;align-items:center;box-shadow:0 10px 30px rgba(44,44,44,.07)}
-.save .ph{aspect-ratio:1;border-radius:12px;background:var(--taupe);overflow:hidden;display:flex;align-items:center;justify-content:center;font:italic 400 15px/1.2 "Cormorant Garamond",serif;color:var(--soft);text-align:center;padding:8px}
-.save .ph img{width:100%;height:100%;object-fit:cover}
-.save .num{font:700 30px/1.1 "Playfair Display",Georgia,serif;color:var(--gold);margin:0 0 4px}
-.save p{margin:0;font-size:15px;color:var(--soft)}
-@media(max-width:820px){.h4h-grid{grid-template-columns:1fr}}
-@media(max-width:560px){.save{grid-template-columns:1fr;gap:14px}.save .ph{aspect-ratio:4/3}.save .ph img{object-position:50% 20%}}
+.proof{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:32px}
+.proof figure{margin:0;background:var(--white);border-radius:16px;overflow:hidden;box-shadow:0 10px 30px rgba(44,44,44,.07)}
+.proof img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:50% 20%;display:block}
+.proof figcaption{padding:18px 20px 22px}
+.proof figcaption .num{font:700 34px/1.1 "Playfair Display",Georgia,serif;color:var(--gold);margin:0 0 6px}
+.proof figcaption p{margin:0;font-size:15.5px;color:var(--soft)}
+@media(max-width:700px){.h4h-top{grid-template-columns:1fr}.proof{grid-template-columns:1fr}}
 </style>
 <section class="heroes" id="heroes">
-  <div class="wrap h4h-grid">
-    <div>
+  <div class="wrap">
+    <div class="h4h-top">
       <img class="h4h-logo" src="/images/corporate-relocation/homes-for-heroes-logo.png" alt="Homes for Heroes logo">
-      <p class="kicker">Bonus savings for those who serve</p>
-      <h2 style="margin-bottom:16px">Homes for Heroes<sup style="font-size:.45em">&reg;</sup> savings</h2>
-      <p class="lede">If your relocating employee serves their community, they may also qualify for Homes for Heroes savings after closing, on top of everything above.</p>
-      <ul class="pills">
-        <li>Healthcare</li><li>Educators</li><li>Military and Veterans</li><li>Firefighters and EMS</li><li>Law Enforcement</li>
-      </ul>
-    </div>
-    <div class="savings">
-      <div class="save">
-        <div class="ph"><img src="/images/corporate-relocation/citlalit-flores-homes-for-heroes-check.jpg" alt="Citlalit Flores holding her Homes for Heroes savings check for $2,841.12" loading="lazy"></div>
-        <div><p class="num">$2,841.12</p><p>My client Citlalit F. received Hero Rewards after closing on her home.</p></div>
+      <div>
+        <p class="kicker">Bonus savings for those who serve</p>
+        <h2>Homes for Heroes<sup style="font-size:.45em">&reg;</sup></h2>
       </div>
-      <div class="save">
-        <div class="ph"><img src="/images/corporate-relocation/amy-rolando-healthcare-hero.jpg" alt="Amy and Rolando holding a Homes for Heroes savings check for $2,445.97" loading="lazy"></div>
-        <div><p class="num">$2,445.97</p><p>Amy and Rolando, Healthcare Heroes, saved with Homes for Heroes.</p></div>
-      </div>
-      <p class="fine" style="margin:0">Hero Rewards are paid by Homes for Heroes, Inc. after closing. Amounts vary by transaction and program eligibility, and are not available in every state.</p>
     </div>
+    <p class="lede">If you serve your community in one of the professions below, you may also qualify for Homes for Heroes savings after closing, on top of everything above.</p>
+    <ul class="pills"><li>Healthcare</li><li>Educators</li><li>Military and Veterans</li><li>Firefighters and EMS</li><li>Law Enforcement</li></ul>
+    <div class="proof">
+      <figure><img src="/images/corporate-relocation/citlalit-flores-homes-for-heroes-check.jpg" alt="Citlalit Flores holding her Homes for Heroes savings check for $2,841.12" loading="lazy"><figcaption><p class="num">$2,841.12</p><p>My client Citlalit F. received Hero Rewards after closing on her home.</p></figcaption></figure>
+      <figure><img src="/images/corporate-relocation/amy-rolando-healthcare-hero.jpg" alt="Amy and Rolando holding a Homes for Heroes savings check for $2,445.97" loading="lazy"><figcaption><p class="num">$2,445.97</p><p>Amy and Rolando, Healthcare Heroes, saved with Homes for Heroes.</p></figcaption></figure>
+    </div>
+    <p class="fine" style="margin:18px 0 0">Hero Rewards are paid by Homes for Heroes, Inc. after closing. Amounts vary by transaction and program eligibility, and are not available in every state.</p>
   </div>
 </section>
 
-<!-- 6. REALTOR PARTNERS -->
+<!-- REALTOR PARTNERS -->
 <style>
 .agents{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:40px}
-.agent{border:1px solid var(--taupe);border-radius:16px;padding:26px;display:flex;flex-direction:column;gap:6px}
+.agent{display:flex;flex-direction:column;gap:4px}
 .agent h3{margin-bottom:6px}
-.agent .co{font-size:15px;color:var(--ink);font-weight:500}
-.agent .lic{font-size:13.5px;color:var(--soft);margin-bottom:10px}
+.agent .co{font-size:15px;color:var(--ink)!important;font-weight:500}
+.agent .lic{font-size:13.5px!important;margin-bottom:10px!important}
 .agent a{font-size:15.5px;text-decoration:none;color:var(--gold);font-weight:500;overflow-wrap:anywhere;padding:4px 0}
 .agent a:hover{text-decoration:underline}
 .optional{margin-top:24px;border-left:3px solid var(--gold);padding:4px 0 4px 16px;font-size:15px;color:var(--soft);max-width:820px}
@@ -262,29 +219,31 @@ import Layout from '../layouts/Layout.astro';
 </style>
 <section id="realtors">
   <div class="wrap">
-    <p class="kicker">Optional Sacramento Realtor partners</p>
+    <p class="kicker">Optional Sacramento Realtor Partners</p>
     <h2 style="margin-bottom:16px">A coordinated team makes a real difference</h2>
     <p class="lede">In my experience, buyers whose Realtor and loan officer work closely together tend to write more competitive offers and have a smoother path to closing. If you would like a local introduction, these are three agents I trust.</p>
     <div class="agents">
-      <div class="agent"><h3>Denice M Dell</h3><p class="co" style="margin:0">Navigate Realty</p><p class="lic" style="margin:0 0 10px">Responsible Broker: Side, Inc., DRE #02014153<br>Salesperson DRE #01425525</p><a href="tel:+19164022307">(916) 402-2307</a><a href="mailto:denice@teamnavigate.com">denice@teamnavigate.com</a></div>
-      <div class="agent"><h3>Pri Kaur Jagait</h3><p class="co" style="margin:0">Known Property Management and Realty</p><p class="lic" style="margin:0 0 10px">Broker DRE #02065151</p><a href="tel:+19162727308">(916) 272-7308</a><a href="mailto:pri.sjrealestate@gmail.com">pri.sjrealestate@gmail.com</a></div>
-      <div class="agent"><h3>Shawn Hill</h3><p class="co" style="margin:0">eXp Realty of California, Inc.</p><p class="lic" style="margin:0 0 10px">Broker DRE #01878277<br>Salesperson DRE #02190808</p><a href="tel:+19166714445">(916) 671-4445</a><a href="mailto:realestatebyshawnhill@gmail.com">realestatebyshawnhill@gmail.com</a></div>
+      <div class="card agent"><h3>Denice M Dell</h3><p class="co">Navigate Realty</p><p class="lic">Responsible Broker: Side, Inc., DRE #02014153<br>Salesperson DRE #01425525</p><a href="tel:+19164022307">(916) 402-2307</a><a href="mailto:denice@teamnavigate.com">denice@teamnavigate.com</a></div>
+      <div class="card agent"><h3>Pri Kaur Jagait</h3><p class="co">Known Property Management and Realty</p><p class="lic">Broker DRE #02065151</p><a href="tel:+19162727308">(916) 272-7308</a><a href="mailto:pri.sjrealestate@gmail.com">pri.sjrealestate@gmail.com</a></div>
+      <div class="card agent"><h3>Shawn Hill</h3><p class="co">eXp Realty of California, Inc.</p><p class="lic">Broker DRE #01878277<br>Salesperson DRE #02190808</p><a href="tel:+19166714445">(916) 671-4445</a><a href="mailto:realestatebyshawnhill@gmail.com">realestatebyshawnhill@gmail.com</a></div>
     </div>
     <p class="optional">Choosing any Realtor or lender is always 100% optional and voluntary. You are free to work with any real estate agent or lender you choose. Agents listed here do not pay for placement, and no referral fees are exchanged.</p>
   </div>
 </section>
 
-<!-- 7. FINAL CTA -->
+<!-- FINAL CTA -->
 <style>
 .final{background:var(--ink);color:var(--cream);text-align:center}
-.final q{display:block;max-width:820px;margin:0 auto 34px;font:italic 400 clamp(26px,3.6vw,38px)/1.3 "Cormorant Garamond",Georgia,serif;color:var(--white);quotes:"\201C" "\201D"}
-.final .who{font-size:15px;color:rgba(245,240,232,.7);margin:-18px 0 34px}
-.final .contact{margin-top:28px;display:flex;flex-wrap:wrap;justify-content:center;gap:10px 28px;font-size:17px}
+.final h2{color:var(--white);margin-bottom:28px}
+.final q{display:block;max-width:820px;margin:0 auto 18px;font:italic 400 clamp(24px,3.4vw,34px)/1.3 "Cormorant Garamond",Georgia,serif;color:var(--white);quotes:"\201C" "\201D"}
+.final .who{font-size:15px;color:rgba(245,240,232,.7);margin:0 0 30px}
+.final .contact{margin-top:26px;display:flex;flex-wrap:wrap;justify-content:center;gap:10px 28px;font-size:17px}
 .final .contact a{text-decoration:none;color:var(--cream);padding:6px 0}
-.final .contact a:hover{color:var(--gold)}
+.final .contact a:hover{color:#E2B44A}
 </style>
 <section class="final" id="book">
   <div class="wrap">
+    <h2>Ready to talk through your numbers?</h2>
     <q>There is literally no risk in having a free conversation with me, only knowledge to gain and power to grab.</q>
     <p class="who">Joanna Perry</p>
     <a class="btn btn-gold" href="https://link.theradcrm.com/widget/bookings/phone-meeting-joanna" target="_blank" rel="noopener">Book a Free Relocation Strategy Call</a>
@@ -292,9 +251,10 @@ import Layout from '../layouts/Layout.astro';
   </div>
 </section>
 
-<!-- 8. FOOTER AND DISCLOSURES -->
+<!-- DISCLOSURES -->
 <style>
 .page-disc{background:var(--cream);padding:56px 0 40px;font-size:14px;color:var(--soft)}
+.page-disc h3{font-size:20px;font-weight:600;margin-bottom:18px}
 .f-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px}
 .disc{font-size:15px;color:var(--ink);line-height:1.7;margin:0 0 14px}
 .page-disc p{margin:0 0 10px}
@@ -305,6 +265,7 @@ import Layout from '../layouts/Layout.astro';
 </style>
 <section class="page-disc" aria-label="Licensing and disclosures">
   <div class="wrap">
+    <h3>Licensing and Disclosures</h3>
     <div class="f-grid">
       <div>
         <p style="color:var(--ink);font-weight:500">Joanna Perry, CEO and Senior Mortgage Broker | The Loan Lady Club | Xpert Home Lending, Inc.</p>
@@ -332,11 +293,12 @@ import Layout from '../layouts/Layout.astro';
 .relo{--gold:#B8860B;--cream:#F5F0E8;--ink:#2C2C2C;--taupe:#E8E2D9;--white:#FFFFFF;--soft:rgba(44,44,44,.72)}
 .relo *{box-sizing:border-box;min-width:0}
 .relo{background:var(--white);color:var(--ink);font:400 17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
-.relo h1,.relo h2,.relo h3{font-family:"Playfair Display",Georgia,serif;color:var(--ink);margin:0;line-height:1.12}
+.relo h1,.relo h2,.relo h3,.relo h4{font-family:"Playfair Display",Georgia,serif;color:var(--ink);margin:0;line-height:1.12}
 h2{font-weight:600;font-size:clamp(30px,4.4vw,40px)}
 h3{font-weight:500;font-size:clamp(20px,2.4vw,23px)}
 p{margin:0 0 1em}
 a{color:inherit}
+:global(html){scroll-behavior:smooth;scroll-padding-top:90px}
 .wrap{max-width:1180px;margin:0 auto;padding:0 22px}
 section{padding:clamp(64px,9vw,104px) 0}
 .kicker{font:500 16px/1.4 Inter,sans-serif;color:var(--gold);margin:0 0 14px}
@@ -346,7 +308,10 @@ section{padding:clamp(64px,9vw,104px) 0}
 .btn:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 .btn-gold{background:var(--gold);color:var(--white)}
 .btn-gold:hover{background:#9c7209}
-.btn-line{border:1.5px solid currentColor;background:transparent}
 .fine{font-size:13px;color:rgba(44,44,44,.6)}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.card{border:1px solid var(--taupe);border-radius:16px;padding:26px;background:var(--white)}
+.card h4{font-weight:600;font-size:19px;line-height:1.3;margin-bottom:8px}
+.card p{margin:0;font-size:16px;color:var(--soft)}
+.cta-row{margin-top:32px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}:global(html){scroll-behavior:auto}}
 </style>
