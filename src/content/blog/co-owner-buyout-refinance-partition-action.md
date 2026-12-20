@@ -51,6 +51,10 @@ Becky didn't know what to do. Buying a replacement home was out of the question.
 
 While she was still trying to think through her options, her father filed a motion in civil court. The court granted it. The judgment said the home had to be listed for sale within 15 days.
 
+<div class="social-embed">
+  <div class="fb-post" data-href="https://www.facebook.com/permalink.php?story_fbid=pfbid02US6ekB23WqBPLfeKaD8eLD4RYaqHrimnV4qjCbi3JLNB1XBuRFELrb1kmDcLcxohl&amp;id=100041453576562" data-width="" data-show-text="true"></div>
+</div>
+
 ## What is a partition action?
 
 A partition action is a civil lawsuit where one co-owner asks the court to divide or sell a property the owners share. In California, a co-owner generally has the right to ask for partition, even if the other owner wants to keep the property.
@@ -155,3 +159,7 @@ Becky assumed the judgment was the end of the story because no one had told her 
 If you or someone you know is facing a partition action, or a co-ownership situation that feels impossible, the first step is a [30-minute phone consultation](https://link.theradcrm.com/widget/bookings/phone-meeting-joanna). There is no credit pull for that conversation. We look at where you stand and whether a buyout could work, and you decide what happens next. You can also see the [loan programs I work with](/loan-products).
 
 Knowledge is power, and there is often more room to work with than people realize.
+
+<div class="social-embed">
+  <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DhJm7f4FDJn/" data-instgrm-version="14" style="max-width:500px; width:100%;"><a href="https://www.instagram.com/p/DhJm7f4FDJn/">See the story in 9 slides on Instagram</a></blockquote>
+</div>
